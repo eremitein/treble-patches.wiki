@@ -1,5 +1,5 @@
 ## Download
-[GSI ARM64 A-only (2020.02.23)](https://drive.google.com/file/d/1PxLPNcsQMlKa09kUQok7q2SrLwdhd7K4/view) || [GSI ARM64 A/B (2020.02.23)](https://drive.google.com/file/d/1Vs9zr0qbAitMtq-UGT2bVBoxpGDntd65/view)
+[GSI ARM64 A-only vanilla (2020.02.23) v212](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.02.23/lineage171-phh-200223-arm64a-vanilla-zero.img.7z/download) || [GSI ARM64 A/B vanilla (2020.02.23) v212](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.02.23/lineage171-phh-200223-arm64ab-vanilla-zero.img.7z/download)
 
 ## About
 **LOSQ** is a project which based on [LineageOS](https://github.com/LineageOS) and [Andy Yan](https://github.com/AndyCGYan)'s Treble GSI patches. Built with all Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag.
