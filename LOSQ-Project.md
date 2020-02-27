@@ -1,5 +1,5 @@
 ## Download
-[GSI ARM64 A-only vanilla (2020.02.23) v212](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.02.23/lineage171-phh-200223-arm64a-vanilla-zero.img.7z/download) || [GSI ARM64 A/B vanilla (2020.02.23) v212](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.02.23/lineage171-phh-200223-arm64ab-vanilla-zero.img.7z/download)
+[GSI ARM64 A-only vanilla (2020.02.27) v212](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.02.27/lineage171-phh-200227-arm64a-vanilla-zero.img.7z/download) || [GSI ARM64 A/B vanilla (2020.02.27) v212](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.02.27/lineage171-phh-200227-arm64ab-vanilla-zero.img.7z/download)
 
 ## About
 **LOSQ** is a project which based on [LineageOS](https://github.com/LineageOS) and [Andy Yan](https://github.com/AndyCGYan)'s Treble GSI patches. Built with all Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag.
@@ -8,6 +8,10 @@ Fully compatible with PHH-Treble patches exclude two low level changes:
 - by default exist file /system/phh/secure (for Google Certification PASS)  
 
 ## Changes
+Update (2020.02.27)
+* fixed offline charger
+* small changes for UI overlays (fonts, colors)
+
 Update (2020.02.23)
 * version of patches phh-treble v212
 * added height controller for Q-gestures
