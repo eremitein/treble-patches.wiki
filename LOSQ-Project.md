@@ -4,7 +4,7 @@
 **A-only vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.03.15/losq-v214-arm64a-200315-vanilla.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.03.15/losq-v214-armA-200315-vanilla.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.03.15/losq-v214-a64a-200315-vanilla.img.7z/download)
 
 ## About
-**LOSQ** is a project which based on [LineageOS](https://github.com/LineageOS) and [Andy Yan](https://github.com/AndyCGYan)'s Treble GSI patches. Built with all Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag.
+**LOSQ** is a project which based on [LineageOS](https://github.com/LineageOS) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with all Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag.
 Fully compatible with PHH-Treble patches exclude two low level changes: 
 - no root app, no "su" binary in system 
 - by default exist file /system/phh/secure (for Google Certification PASS)  
