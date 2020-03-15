@@ -5,8 +5,7 @@
 
 ## About
 **LOSQ** is a project which based on [LineageOS](https://github.com/LineageOS) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with all Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag.
-Fully compatible with PHH-Treble patches exclude two low level changes: 
-- no root app, no "su" binary in system 
+Fully compatible with PHH-Treble patches exclude one low level change:
 - by default exist file /system/phh/secure (for Google Certification PASS)  
 
 ## Changes
