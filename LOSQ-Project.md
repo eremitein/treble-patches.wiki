@@ -1,5 +1,7 @@
 ## Download
-[GSI ARM64 A-only vanilla (2020.02.27) v212](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.02.27/lineage171-phh-200227-arm64a-vanilla-zero.img.7z/download) || [GSI ARM64 A/B vanilla (2020.02.27) v212](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.02.27/lineage171-phh-200227-arm64ab-vanilla-zero.img.7z/download)
+**A/B vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.03.15/losq-v214-arm64ab-200315-vanilla.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.03.15/losq-v214-armAB-200315-vanilla.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.03.15/losq-v214-a64ab-200315-vanilla.img.7z/download)
+
+**A-only vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.03.15/losq-v214-arm64a-200315-vanilla.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.03.15/losq-v214-armA-200315-vanilla.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.03.15/losq-v214-a64a-200315-vanilla.img.7z/download)
 
 ## About
 **LOSQ** is a project which based on [LineageOS](https://github.com/LineageOS) and [Andy Yan](https://github.com/AndyCGYan)'s Treble GSI patches. Built with all Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag.
@@ -8,6 +10,21 @@ Fully compatible with PHH-Treble patches exclude two low level changes:
 - by default exist file /system/phh/secure (for Google Certification PASS)  
 
 ## Changes
+Update (2020.03.15)
+* version of patches phh-treble v214
+* QS panel reworked (now it's 4x4 tiles)
+* added three-fingers-swipe to screenshot gesture
+* removed annoying suggestions in Settings top
+* reworked offline charger realization for MTK
+* system speed up with forced AOT optimization
+* slightly reworked Trebuchet for speed up
+* separated toggle for screenshot sound
+* removed ugly divider lines in Settings UI (not all of them)
+* disabled "Customize your Pixel device" suggestion (probably from v210)
+* on battery saver auto dark mode disabled, you can choise light/dark theme
+* reworked Xiaomi DT2W, used new treble implementation (thanks again, phhusson!)
+* updated Redmi 6 Pro overlay
+
 Update (2020.02.27)
 * fixed offline charger
 * small changes for UI overlays (fonts, colors)
