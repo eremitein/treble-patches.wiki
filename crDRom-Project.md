@@ -1,7 +1,7 @@
 ## Download
-**A/B vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/crDRom/2020.03.29/crdroid-6.4-arm64ab-200329-vanilla-v214.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/crDRom/2020.03.29/crdroid-6.4-armAB-200329-vanilla-v214.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/crDRom/2020.03.29/crdroid-6.4-a64ab-200329-vanilla-v214.img.7z/download)
+**A/B vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/crDRom/2020.03.30/crdroid-6.4-arm64ab-200330-vanilla-v214.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/crDRom/2020.03.30/crdroid-6.4-armAB-200330-vanilla-v214.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/crDRom/2020.03.30/crdroid-6.4-a64ab-200330-vanilla-v214.img.7z/download)
 
-**A-only vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/crDRom/2020.03.29/crdroid-6.4-arm64a-200329-vanilla-v214.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/crDRom/2020.03.29/crdroid-6.4-armA-200329-vanilla-v214.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/crDRom/2020.03.29/crdroid-6.4-a64a-200329-vanilla-v214.img.7z/download)
+**A-only vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/crDRom/2020.03.30/crdroid-6.4-arm64a-200330-vanilla-v214.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/crDRom/2020.03.30/crdroid-6.4-armA-200330-vanilla-v214.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/crDRom/2020.03.30/crdroid-6.4-a64a-200330-vanilla-v214.img.7z/download)
 
 ## About
 **crDRom** is a project which based on [crDroid](https://github.com/crdroidandroid) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with some Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as original Phh AOSP GSI.
@@ -9,10 +9,10 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
-Initial release (2020.03.29)
+Initial release (2020.03.30)
 * version of patches phh-treble v214+
 * changed the Phh "Main Icon"
-* certification (after installing Gapps) on my device passed without any patches and magisk
+* certification (after installing Gapps) on my device passed without any patches and Magisk
 * tuning status bar, icons more tightly to each other
 * additional fixes for Mi A2 lite (now no treble patches after installation)
 * included DT2W option for some Xiaomi devices (works on MiA2Lite)
@@ -30,11 +30,11 @@ Initial release (2020.03.29)
 * updated Redmi 6 Pro overlay
 * for Mi A2 Lite LTE is set by default
 * fixed data usage informer logic (very weird by-default, hum)
-* fixed offline charger for some divices (mostly Qualcomm, few MTK)
+* fixed offline charger for some devices (mostly Qualcomm, few MTK)
 * removed annoying suggestions in Settings top
 * slightly reworked stock Launcher for speed up
 * system speed up with forced AOT optimization
-* on battery saver auto dark mode disabled, you can choise light/dark theme
+* on battery saver auto dark mode disabled, you can choose light/dark theme
 * removed ugly divider lines in Settings UI (not all of them)
 * and few fixes for UI and notched devices
 
