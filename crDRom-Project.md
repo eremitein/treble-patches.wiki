@@ -1,7 +1,7 @@
 ## Download
-**A/B vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/crDRom/2020.03.30/crdroid-6.4-arm64ab-200330-vanilla-v214.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/crDRom/2020.03.30/crdroid-6.4-armAB-200330-vanilla-v214.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/crDRom/2020.03.30/crdroid-6.4-a64ab-200330-vanilla-v214.img.7z/download)
+**A/B vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/crDRom/2020.04.01/crdroid-6.4-arm64ab-200401-vanilla-v214.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/crDRom/2020.04.01/crdroid-6.4-armAB-200401-vanilla-v214.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/crDRom/2020.04.01/crdroid-6.4-a64ab-200401-vanilla-v214.img.7z/download)
 
-**A-only vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/crDRom/2020.03.30/crdroid-6.4-arm64a-200330-vanilla-v214.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/crDRom/2020.03.30/crdroid-6.4-armA-200330-vanilla-v214.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/crDRom/2020.03.30/crdroid-6.4-a64a-200330-vanilla-v214.img.7z/download)
+**A-only vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/crDRom/2020.04.01/crdroid-6.4-arm64a-200401-vanilla-v214.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/crDRom/2020.04.01/crdroid-6.4-armA-200401-vanilla-v214.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/crDRom/2020.04.01/crdroid-6.4-a64a-200401-vanilla-v214.img.7z/download)
 
 ## About
 **crDRom** is a project which based on [crDroid](https://github.com/crdroidandroid) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with some Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as original Phh AOSP GSI.
@@ -9,6 +9,16 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+Update (2020.04.01)
+* recent changes from the project itself, corrections, additional translation
+* screen recorder removed by the developer (hmm, nice fix)
+* updated GoogleSans stock fonts, now there are no problems with symbols
+* in the launcher the adaptive display of icons has been fixed
+* added FM-radio (for test)
+* several small fixes
+
+**BUGS:** during the test, two bugs were found from the first release: the record in the stock dialer does not work, some user applications cannot be deleted through the interface (only can with "pm uninstall")
+
 Initial release (2020.03.30)
 * version of patches phh-treble v214+
 * changed the Phh "Main Icon"
