@@ -1,0 +1,109 @@
+## Download
+**A/B vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/CAOS/2020.03.15/caos-v214-arm64ab-200315-vanilla.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/CAOS/2020.03.15/caos-v214-armAB-200315-vanilla.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/CAOS/2020.03.15/caos-v214-a64ab-200315-vanilla.img.7z/download)
+
+**A-only vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/CAOS/2020.03.15/caos-v214-arm64a-200315-vanilla.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/CAOS/2020.03.15/caos-v214-armA-200315-vanilla.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/CAOS/2020.03.15/caos-v214-a64a-200315-vanilla.img.7z/download)
+
+## About
+**CAOS** (**C**ustom **A**OSP **OS**) is a project which based on [phhusson](https://github.com/phhusson)'s Treble AOSP GSI.
+I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude two low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS)
+
+## Changes
+Update (2020.03.15)
+* version of patches phh-treble v214
+* fixed QS editor (now four columns)
+* webview updated to 80.0
+
+Update (2020.03.13)
+* fixed dark theme trigger in settings and QS tiles
+* QS panel reworked (now it's 4x4 tiles)
+* added three-fingers-swipe to screenshot gesture
+* removed annoying suggestions in Settings top
+* reworked offline charger realization for MTK 
+* system speed up with forced AOT optimization
+* slightly reworked Launcher3 for speed up
+* separated toggle for screenshot sound 
+* added patches from Phhusson until 2020.03.08
+
+Update (2020.03.05)
+* version of patches phh-treble v213
+* removed ugly divider lines in Settings UI
+* disabled "Customize your Pixel device" suggestion (probably from v210)
+* on battery saver auto dark mode disabled, you can choise light/dark theme
+* reworked Xiaomi DT2W, used new treble implementation (thanks again, phhusson!)
+* reworked offline charger (now maybe help for none Qualcomm devices)
+* disabled advance anti-falsing classifier on the lockscreen
+* updated Redmi 6 Pro overlay
+* BUGS: The trigger for turning on a dark theme does not work in the settings. You can enable by tapping along the line itself or from QS tiles
+
+Update (2020.02.27)
+* built with signature spoofing patch
+* small changes for UI overlays (fonts, colors)
+* fixed offline charger
+
+Update (2020.02.23)
+* version of patches phh-treble v212
+* added height controller for Q-gestures
+* in default launcher added double tap for screen-off gesture
+* now some pre-installed Apps can be disables from Settings
+* added new overlays for theming: Gray accent, few fonts
+* stock keyboard replaced with LineageOS variant
+* added Calculator from LineageOS 
+* small tweaks for QS panel
+
+Update (2020.02.09) //need clean install!
+* stock AOSP sounds replaced with Q Google sounds
+* fixed issue leads to enter deep doze and disable GPS when driving
+* added additional CLI utils: 7z, ntfs-3g & vim
+
+Update (2020.02.07)
+* in stock camera removed HAL3 green artefacts which exist on Xiaomi devices 
+* to Messaging added some patches: show return key while typing SMS, allow to mark SMS as read from notification
+* in Theming menu added selector to changing icons style (statusbar, QS)
+* fixed black USSD window in white theme
+
+Update (2020.02.04)
+* version of patches phh-treble v210
+* fixed status info of security patches (system and vendor)
+* Messaging returned from AOSP with patches, notifications works, selecting SIM works after set once in system settings
+* DeckClock also returned patched - the alarm mode works
+* added a choice of color accent design, font, icons in the Display menu (native legacy Android 10 feature)
+
+Update (2020.01.10)
+* version of patches phh-treble v209
+* replaced Gallery2 with SimpleGallery-legacy
+* added display of SELinux status in Settings
+* fixed DeskClock widget (with the GoogleSans font was cropped)
+* turned off the indicator flashing when the battery level is low
+* replaced wallpaper (not boring ?;)
+* fixed some visual design flaws
+* for Mi A2 Lite, LTE is set by default
+
+Update (2019.12.17)
+* based on patches phh v208
+* fixed doze pulse notifications (wake-up screen, ambient mode)
+* changed visual style, color accent Pixel
+* added option "Swipe for notifications" for fingerprint scanner
+* DPI change setting is now in the "Display" section
+* IMEI info is hidden under each available SIM card
+* added 0.2x and 0.8x to the animation speed selection menu
+* added the Recovery option to the reboot menu
+
+Update (2019.12.15)
+* fixed DT2W option for goodix touch panels on Xiaomi devices (works on MiA2Lite)
+* fixed a small visual bug (on the lockscreen the battery icon was shifted to the right)
+* added patches from v207
+* changed the "Main Icon"
+
+Initial release
+* no root 
+* no problems with the alarm clock and SMS notifications
+* certification (after installing gapps) on my device passed without any patches and magisk 
+* tuning of the status bar, icons more tightly to each other 
+* removed the search bar on the launcher main screen 
+* on Xiaomi devices (with some touch panels) the DT2W option will be available 
+* additional fixes for Mi A2 lite (now no need treble patches after installation) 
+* and more minor edits
+
+## Bugs
+* excluding fixes, the same as on v210 vanilla 
+(in some cases does not work: broadcasting on TV, calls via BT; offline charging does not work normally - the splash logo is constantly on; problems with GPS etc etc)
