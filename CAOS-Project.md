@@ -1,13 +1,25 @@
 ## Download
-**A/B vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/CAOS/2020.03.15/caos-v214-arm64ab-200315-vanilla.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/CAOS/2020.03.15/caos-v214-armAB-200315-vanilla.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/CAOS/2020.03.15/caos-v214-a64ab-200315-vanilla.img.7z/download)
+**A/B vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/CAOS/2020.04.14/caos-v215-arm64ab-200414-vanilla.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/CAOS/2020.04.14/caos-v215-armAB-200414-vanilla.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/CAOS/2020.04.14/caos-v215-a64ab-200414-vanilla.img.7z/download)
 
-**A-only vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/CAOS/2020.03.15/caos-v214-arm64a-200315-vanilla.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/CAOS/2020.03.15/caos-v214-armA-200315-vanilla.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/CAOS/2020.03.15/caos-v214-a64a-200315-vanilla.img.7z/download)
+**A-only vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/CAOS/2020.04.14/caos-v215-arm64a-200414-vanilla.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/CAOS/2020.04.14/caos-v215-armA-200414-vanilla.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/CAOS/2020.04.14/caos-v215-a64a-200414-vanilla.img.7z/download)
 
 ## About
 **CAOS** (**C**ustom **A**OSP **OS**) is a project which based on [phhusson](https://github.com/phhusson)'s Treble AOSP GSI.
 I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude two low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+Update (2020.04.14)
+* v215 phh-treble base
+* April Google update
+* added doubletap-to-sleep on lockscreen
+* option to change QS panel transparency (5 levels)
+* option to change QS panel layout (3x3, 4x3, 3x4 and 5x5)
+* option to set statusbar icon spacing (need reboot to properly apply changes)
+* possibility to hide pill in full gestural navigation mode
+* added four additional dark themes
+* much UI theme improvements
+* speed up tweak
+
 Update (2020.03.15)
 * version of patches phh-treble v214
 * fixed QS editor (now four columns)
