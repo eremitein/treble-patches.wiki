@@ -18,6 +18,7 @@ Update (2020.04.14)
 * possibility to hide pill in full gestural navigation mode
 * added four additional dark themes
 * much UI theme improvements
+* added a lot of fonts overlays
 * speed up tweak
 
 Update (2020.03.15)
