@@ -1,7 +1,5 @@
 ## Download
-**A/B vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/crDRom/2020.04.03/crdroid-6.4-arm64ab-200403-vanilla-v214.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/crDRom/2020.04.03/crdroid-6.4-armAB-200403-vanilla-v214.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/crDRom/2020.04.03/crdroid-6.4-a64ab-200403-vanilla-v214.img.7z/download)
-
-**A-only vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/crDRom/2020.04.03/crdroid-6.4-arm64a-200403-vanilla-v214.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/crDRom/2020.04.03/crdroid-6.4-armA-200403-vanilla-v214.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/crDRom/2020.04.03/crdroid-6.4-a64a-200403-vanilla-v214.img.7z/download)
+**All builds** (https://sourceforge.net/projects/treblerom/files/crDRom)
 
 ## About
 **crDRom** is a project which based on [crDroid](https://github.com/crdroidandroid) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with some Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as original Phh AOSP GSI.
@@ -9,6 +7,10 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+Update (2020.04.03) v2
+* deep sleep fix included (partially based on patch by Hamido)
+* Dialer with full photo support (only for arm64 targets)
+
 Update (2020.04.03)
 * recent patches from phh-treble
 * recent changes from the project itself, corrections, additional translation
