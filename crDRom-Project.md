@@ -1,5 +1,5 @@
 ## Download
-**All builds** (https://sourceforge.net/projects/treblerom/files/crDRom)
+**[All target builds](https://sourceforge.net/projects/treblerom/files/crDRom)**
 
 ## About
 **crDRom** is a project which based on [crDroid](https://github.com/crdroidandroid) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with some Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as original Phh AOSP GSI.
