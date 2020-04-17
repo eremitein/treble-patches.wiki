@@ -7,6 +7,19 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+Update (2020.04.16)
+* phh patches v215
+* base is crDroid 6.5 now
+* fixed error when uninstalling some programs
+* added option to set statusbar icons spacing (need reboot to properly apply changes)
+* leaved traffic informer with my fix for QS header (crDroid team removed it)
+* fixed telephony (by default it didn’t work, as on Havoc 3.3 once)
+* Dialer with full photo support and worked recording
+* deep sleep fix included (partially based on Hamido patch)
+* system UI speed up tweak
+
+**BUGS:** during the test, on some devices found bugs (but in 6.4 they is not exist): bootloop after splash screen; hotspot not works
+
 Update (2020.04.03) v2
 * deep sleep fix included (partially based on patch by Hamido)
 * Dialer with full photo support (only for arm64 targets)
