@@ -7,6 +7,9 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+Update (2020.04.16) v2
+* fixed hotspot issue, which affected some devices
+
 Update (2020.04.16)
 * phh patches v215
 * base is crDroid 6.5 now
