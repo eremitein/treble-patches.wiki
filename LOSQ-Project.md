@@ -1,14 +1,27 @@
 ## Download
-**A/B vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.03.15/losq-v214-arm64ab-200315-vanilla.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.03.15/losq-v214-armAB-200315-vanilla.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.03.15/losq-v214-a64ab-200315-vanilla.img.7z/download)
-
-**A-only vanilla:** [ARM64](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.03.15/losq-v214-arm64a-200315-vanilla.img.7z/download) / [ARM](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.03.15/losq-v214-armA-200315-vanilla.img.7z/download) / [A64](https://sourceforge.net/projects/treblerom/files/LOSQ/2020.03.15/losq-v214-a64a-200315-vanilla.img.7z/download)
+**[All target builds](https://sourceforge.net/projects/treblerom/files/LOSQ)**
 
 ## About
-**LOSQ** is a project which based on [LineageOS](https://github.com/LineageOS) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with all Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag.
-Fully compatible with PHH-Treble patches exclude one low level change:
-- by default exist file /system/phh/secure (for Google Certification PASS)  
+**LOSQ** is a project which based on [LineageOS](https://github.com/LineageOS) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with all Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as an original Phh AOSP GSI.
+
+Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)  
 
 ## Changes
+Update (2020.04.20)
+* version of patches phh-treble v215
+* fixed bug caused some devices to boot
+* tried to fix broken Samsung A30 overlay
+* fixed error when uninstalling some programs
+* option to set statusbar icons spacing (need reboot to properly apply changes)
+* possibility to hide pill in full gestural navigation mode
+* option to change QS panel layout (3x3, 4x3, 3x4 and 5x5)
+* option to change QS panel transparency (5 levels)
+* deep sleep fix included (based on Hamido patch)
+* added four additional dark themes
+* added a lot of fonts overlays
+* much UI theme improvements
+* system UI speed up tweak
+
 Update (2020.03.15)
 * version of patches phh-treble v214
 * QS panel reworked (now it's 4x4 tiles)
