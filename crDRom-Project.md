@@ -7,8 +7,19 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+Update (2020.04.23)
+* crDroid updates
+* fixed boot issue for some devices
+* fixed hotspot issue for some devices
+* included reworked deep sleep fix
+* tried fix lags for some devices (no success)
+* fixed SystemUI issues for some devices
+* normal Samsung A30 overlay
+* less system size
+
 Update (2020.04.16) v2
 * fixed hotspot issue, which affected some devices
+BUGS: for some devices impossible install GApps
 
 Update (2020.04.16)
 * phh patches v215
