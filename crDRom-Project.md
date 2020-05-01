@@ -7,7 +7,7 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
-Update (2020.04.23)
+**Update (2020.04.23)**
 * crDroid updates
 * fixed boot issue for some devices
 * fixed hotspot issue for some devices
@@ -17,11 +17,12 @@ Update (2020.04.23)
 * normal Samsung A30 overlay
 * less system size
 
-Update (2020.04.16) v2
+**Update (2020.04.16) v2**
 * fixed hotspot issue, which affected some devices
+
 BUGS: for some devices impossible install GApps
 
-Update (2020.04.16)
+**Update (2020.04.16)**
 * phh patches v215
 * base is crDroid 6.5 now
 * fixed error when uninstalling some programs
@@ -32,20 +33,20 @@ Update (2020.04.16)
 * deep sleep fix included (partially based on Hamido patch)
 * system UI speed up tweak
 
-**BUGS:** during the test, on some devices found bugs (but in 6.4 they is not exist): bootloop after splash screen; hotspot not works
+BUGS: during the test, on some devices found bugs (but in 6.4 they is not exist): bootloop after splash screen; hotspot not works
 
-Update (2020.04.03) v2
+**Update (2020.04.03) v2**
 * deep sleep fix included (partially based on patch by Hamido)
 * Dialer with full photo support (only for arm64 targets)
 
-Update (2020.04.03)
+**Update (2020.04.03)**
 * recent patches from phh-treble
 * recent changes from the project itself, corrections, additional translation
 * screen recorder (since 2nd build) now available in Buttons > Power menu
 * fixed call-recording in stock Dialer
 * another FM-radio (for test again)
 
-Update (2020.04.01)
+**Update (2020.04.01)**
 * recent changes from the project itself, corrections, additional translation
 * screen recorder removed by the developer (hmm, nice fix)
 * updated GoogleSans stock fonts, now there are no problems with symbols
@@ -53,9 +54,9 @@ Update (2020.04.01)
 * added FM-radio (for test)
 * several small fixes
 
-**BUGS:** during the test, two bugs were found from the first release: the record in the stock dialer does not work, some user applications cannot be deleted through the interface (only can with "pm uninstall")
+BUGS: during the test, two bugs were found from the first release: the record in the stock dialer does not work, some user applications cannot be deleted through the interface (only can with "pm uninstall")
 
-Initial release (2020.03.30)
+**Initial release (2020.03.30)**
 * version of patches phh-treble v214+
 * changed the Phh "Main Icon"
 * certification (after installing Gapps) on my device passed without any patches and Magisk
@@ -85,4 +86,4 @@ Initial release (2020.03.30)
 * and few fixes for UI and notched devices
 
 ## Bugs
-* excluding fixes, the same as on all Q GSI (in some cases does not work: broadcasting on TV, calls via BT; offline charging does not work normally for many devices - the splash logo is constantly on; problems with GPS etc etc)
+* excluding fixes, the same as on all Q GSI (in some cases does not work: broadcasting on TV, calls via BT; offline charging does not work normally for many devices; problems with GPS etc etc)
