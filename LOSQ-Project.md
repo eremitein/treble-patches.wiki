@@ -7,7 +7,21 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)  
 
 ## Changes
-Update (2020.04.20)
+**Update (2020.05.01)**
+* updated Lineage sources (still April SPL)
+* added initial support for checking and getting GSI updates, now Updater can check new updates and download it on phone (or user can copy link and download it manually), installing also only in manual mode
+* added switches for vpn, data saver, mic, location and roaming statusbar icons
+* adaptive dark theme support for Dialer, Messages, Contacts and keyboard
+* toggle for emergency affordance in power menu
+* improving statusbar icon spacing overlays
+* can set brightness slider bottom position
+* removed annoying build number in qs
+* added call recording in Dialer
+* webview updated to Bromite 81
+* PIN lockscreen quick unlock
+* less system size
+
+**Update (2020.04.20)**
 * version of patches phh-treble v215
 * fixed bug caused some devices to boot
 * tried to fix broken Samsung A30 overlay
@@ -22,7 +36,7 @@ Update (2020.04.20)
 * much UI theme improvements
 * system UI speed up tweak
 
-Update (2020.03.15)
+**Update (2020.03.15)**
 * version of patches phh-treble v214
 * QS panel reworked (now it's 4x4 tiles)
 * added three-fingers-swipe to screenshot gesture
@@ -37,17 +51,17 @@ Update (2020.03.15)
 * reworked Xiaomi DT2W, used new treble implementation (thanks again, phhusson!)
 * updated Redmi 6 Pro overlay
 
-Update (2020.02.27)
+**Update (2020.02.27)**
 * fixed offline charger
 * small changes for UI overlays (fonts, colors)
 
-Update (2020.02.23)
+**Update (2020.02.23)**
 * version of patches phh-treble v212
 * added height controller for Q-gestures
 * reverted network speed indicator with some changes for notched devices
 * added new overlays for theming: Gray & Pixel accents, few fonts
 
-Update (2020.02.20) //need clean install!
+**Update (2020.02.20)** //need clean install!
 * reverted AudioFX
 * replaced Gallery2 with SimpleGallery-legacy
 * now some pre-installed Apps can be disables from Settings
@@ -56,7 +70,7 @@ Update (2020.02.20) //need clean install!
 * in Trebuchet launcher added double tap for screen-off gesture
 * stock sounds replaced with Q Google sounds
 
-Initial release
+**Initial release**
 * version of patches phh-treble v210
 * changed the "Main Icon"
 * certification (after installing gapps) on my device passed without any patches and magisk 
@@ -79,4 +93,4 @@ Initial release
 * removed Network Traffic Indicator (broked)
 
 ## Bugs
-* excluding fixes, the same as on LineageOS 17.1 by Andy Yan (in some cases does not work: broadcasting on TV, calls via BT; offline charging does not work normally - the splash logo is constantly on; problems with GPS etc etc)
+* excluding fixes, the same as on LineageOS 17.1 by Andy Yan (in some cases does not work: broadcasting on TV, calls via BT; offline charging does not work normally; problems with GPS etc etc)
