@@ -1,0 +1,42 @@
+## Download
+**[All target builds](https://sourceforge.net/projects/treblerom/files/BLESS)**
+
+## About
+**BLESS** is a project which based on [BlissRoms](https://github.com/BlissRoms) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with some Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as original Phh AOSP GSI.
+
+Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)
+
+## Changes
+**Update (2020.05.09)**
+* BlissRoms updates
+* added few fixes for UI and notched devices
+* adapted data usage informer for notched devices
+* reworked stock Launcher: fixed notification dots, removed some stuff (included hardcoded searchbar)
+* replaced GalleryGo with SimpleGallery-legacy
+* fixed Q Google sounds for gappless setup
+* added ExactCalculator from LineageOS
+* fixed call-recording in stock Dialer
+
+**Initial release (2020.05.07)**
+* version of patches phh-treble v215
+* changed the Phh "Main Icon"
+* default font changed to GoogleSans
+* updated overlay for Redmi 6 Pro
+* for Mi A2 Lite LTE is set by default
+* deep sleep fix included (based on patch by Hamido)
+* tuning of the status bar, icons more tightly to each other
+* fixed DeskClock widget (with the GoogleSans font was cropped)
+* offline charging mode fixed, works in enforced (not on all devices)
+* added option to set statusbar icons spacing (need reboot to properly apply changes)
+* certification (after installing gapps) on my device passed without any patches and magisk
+* in stock camera removed HAL3 green artefacts which exist on some Xiaomi devices
+* additional fixes for Mi A2 lite (now no treble patches after installation)
+* on battery saver auto dark mode disabled, you can choose light/dark theme
+* fixed the display of the status of security patches (GSI specific)
+* turned off the indicator flashing when the battery level is low
+* now some pre-installed apps can be disables from Settings
+* few fixes for UI and notched devices
+* system UI speed up tweak
+* added FM-radio (for test)
+
+BUGS: lags while opening apps (on some devices), another bug-list [is there](https://github.com/BlissRoms/bug_reports/issues/6)
