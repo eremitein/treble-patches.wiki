@@ -6,6 +6,19 @@
 I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude two low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+**Update (2020.05.22)**
+* v216+ relevant treble patches
+* updated TrebleApp with some new features
+* (for sample, support DT2W for 'begonia')
+* added jit-optimisation rule
+* speed up tweak (pre-deox) reworked
+* webview updated to Bromite 83.0.4103.76
+* updated Google Sans and slightly reworked fonts
+* emergency icon removed from global actions
+* OOS style switches (picked from HavocOS)
+* custom bootanimation
+* enable NFC tile
+
 **Update (2020.05.13)**
 * v216 phh-treble base
 * May SPL updates
@@ -21,7 +34,6 @@ I began it because original project have not only pros (stability, speed, suppor
 * improving statusbar icon spacing overlays
 * added call recording in Dialer
 * webview updated to Bromite 81
-
 
 **Update (2020.04.14)**
 * v215 phh-treble base
