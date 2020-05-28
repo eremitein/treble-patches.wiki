@@ -6,6 +6,25 @@
 I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude two low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+**Update (2020.05.27)**
+
+general/vanilla changes
+* treble base v217+
+* removed googlesans & simpleday fonts due to licencies (also i guess with Roboto apps can start quickly)
+* more smoothness animations
+* fixed dark mode for Contacts
+* updated SimpleGallery
+
+gapps builds
+* removed FilesGoogle & Chrome
+* to the launcher added double tap to sleep gesture
+* added Velvet to make "Hey, Google" works
+* image size is 2.2Gb
+
+go build
+* removed FilesGoogle, GalleryGo & Chrome
+* image size is 1.3Gb
+
 **Update (2020.05.22)**
 * v216+ relevant treble patches
 * updated TrebleApp with some new features
