@@ -7,6 +7,19 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)  
 
 ## Changes
+**Update (2020.05.30)**
+* treble base v217+
+* French and Russian translations for custom settings
+* reworked dark mode support for few apps (Files, Calculator, DeskClock)
+* adaptive dark theme support for stock apps now is from LineageOS team
+* (some customization functions also now natively from LineageOS team)
+* removed googlesans & simpleday fonts due to licencies (also i guess with Roboto apps can start quickly)
+* OOS style switches (picked from HavocOS)
+* webview updated to Bromite 83.0.4103.76
+* more smoothness animations
+* added jit-optimisation rule
+* updated SimpleGallery
+
 **Update (2020.05.01)**
 * updated Lineage sources (still April SPL)
 * added initial support for checking and getting GSI updates, now Updater can check new updates and download it on phone (or user can copy link and download it manually), installing also only in manual mode
