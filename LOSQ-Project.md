@@ -14,6 +14,7 @@ Fully compatible with PHH-Treble patches exclude one low level change: by defaul
 * adaptive dark theme support for stock apps now is from LineageOS team
 * (some customization functions also now natively from LineageOS team)
 * removed googlesans & simpleday fonts due to licencies (also i guess with Roboto apps can start quickly)
+* in power menu added option to restart SystemUI
 * OOS style switches (picked from HavocOS)
 * webview updated to Bromite 83.0.4103.76
 * more smoothness animations
