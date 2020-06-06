@@ -7,6 +7,18 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+**Update (2020.06.05)**
+* treble patches v219+
+* latest BlissROMs changes
+* added jit-optimisation rule
+* French and Russian translations for custom settings
+* reworked dark mode support for few apps (Files, Calculator, DeskClock)
+* option to set system UI optimization level (use careful, do not set IPS level for OLED)
+* fixed opening apps delay for affected devices (removed fm-radio)
+* stock launcher without changes
+* more smoothness animations
+* updated SimpleGallery
+
 **Update (2020.05.09)**
 * BlissRoms updates
 * added few fixes for UI and notched devices
