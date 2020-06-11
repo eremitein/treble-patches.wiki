@@ -12,6 +12,7 @@ Fully compatible with PHH-Treble patches exclude one low level change: by defaul
 * updated current LineageOS sources (June SPL)
 * fixed opening apps delay for affected devices (removed fm-radio)
 * webview updated to Bromite v83.0.4103.101
+* fixed call recording in Dialer
 
 **Update (2020.05.30)**
 * treble base v217+
