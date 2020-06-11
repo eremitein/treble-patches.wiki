@@ -7,6 +7,11 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+**Update (2020.06.09)**
+* latest changes from v219+
+* updates BlissROMs 12.8 (June SPL)
+* fixed FOD and BT-calls stuff
+
 **Update (2020.06.05)**
 * treble patches v219+
 * latest BlissROMs changes
