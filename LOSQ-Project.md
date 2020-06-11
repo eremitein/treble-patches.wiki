@@ -7,6 +7,12 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)  
 
 ## Changes
+**Update (2020.06.11)**
+* latest changes from treble base v219+
+* updated current LineageOS sources (June SPL)
+* fixed opening apps delay for affected devices (removed fm-radio)
+* webview updated to Bromite v83.0.4103.101
+
 **Update (2020.05.30)**
 * treble base v217+
 * French and Russian translations for custom settings
