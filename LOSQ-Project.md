@@ -7,6 +7,11 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)  
 
 ## Changes
+**Update (2020.06.18)**
+* phh-treble patches is v220
+* updated current LineageOS sources
+* fixed Dialer for some affected devices (added extra permission)
+
 **Update (2020.06.11)**
 * latest changes from treble base v219+
 * updated current LineageOS sources (June SPL)
