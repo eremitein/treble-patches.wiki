@@ -6,6 +6,25 @@
 I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude two low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+**Update (2020.07.08)**
+
+general/vanilla changes
+* Jule SPL
+* treble base v221+
+* Phh Setting moved to bottom of all settings (please don't be scare😄)
+* Calendar replaced to Etar, dark mode supported (from LineageOS)
+* decreased ARM A-only size: vanilla 1136 Mb, gapps-go 1305 Mb
+* added 1.2x animation value
+* Dialer, Messages, Contacts updated
+* Bromite webview updated to v83.0.4103.119
+* by default set 0.8x animation speed
+* some changes for speed up UI
+* lock icon disabled
+
+go build
+* also removed NavGo, MapsGo and GoogleTTS
+* image size is 1305 Mb
+
 **Update (2020.05.27)**
 
 general/vanilla changes
