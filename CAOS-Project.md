@@ -7,8 +7,6 @@ I began it because original project have not only pros (stability, speed, suppor
 
 ## Changes
 **Update (2020.07.08)**
-
-general/vanilla changes
 * Jule SPL
 * treble base v221+
 * Phh Setting moved to bottom of all settings (please don't be scare😄)
@@ -26,8 +24,6 @@ go build
 * image size is 1305 Mb
 
 **Update (2020.05.27)**
-
-general/vanilla changes
 * treble base v217+
 * removed googlesans & simpleday fonts due to licencies (also i guess with Roboto apps can start quickly)
 * more smoothness animations
