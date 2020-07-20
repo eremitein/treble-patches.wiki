@@ -1,4 +1,4 @@
-**Welcome to my personal projects area**
+## **Welcome to my personal projects area**
 
 
 [**CAOS**](https://github.com/eremitein/treble-patches/wiki/CAOS-Project) is a project based on phhusson's AOSP GSI
@@ -7,4 +7,4 @@
 
 [**BLESS**](https://github.com/eremitein/treble-patches/wiki/BLESS-Project) is a project based on BlissROMs
 
-[**crDRom**](https://github.com/eremitein/treble-patches/wiki/crDRom-Project) is a project which based on crDroid
+[**crDRom**](https://github.com/eremitein/treble-patches/wiki/crDRom-Project) is a project based on crDroid
