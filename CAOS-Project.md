@@ -6,6 +6,15 @@
 I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude two low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+**Update (2020.07.22)**
+* added QS tiles: volume panel, USB-tethering
+* (again) fixed error when uninstalling some programs (when plugged SD-card with vFAT FS)
+* reworked speed UI overlays, test them manually on your device for speed/battery improvements
+* disabled some disputable Google components, for sample is fixed overall WiFi speed in the aggregate with GPS + Bluetooth
+* added header padding tuning - set top-indent for QS and Settings screen, useful for devices with huge display (now is experimental, not all settings menus support this)
+* in Dialer added option to set fullscreen contact's photo
+* also small fixes for Dialer: dark theme, translations
+
 **Update (2020.07.08)**
 * Jule SPL
 * treble base v221+
