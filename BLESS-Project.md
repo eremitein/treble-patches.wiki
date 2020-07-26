@@ -7,6 +7,16 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+**Update (2020.07.25)**
+* Jule SPL
+* Treble patches v221+
+* Phh Setting moved to bottom of all settings (please don't be scare😄)
+* reworked speed UI overlays, test them manually on your device for speed/battery improvements
+* disabled some disputable Google components, for sample is fixed overall WiFi speed in the aggregate with GPS + Bluetooth
+* Dialer from CAOS: option to set fullscreen contact's photo, small theme fixes, translations
+* also small theme fixes for Messages app
+* BlissROMs 12.10 base
+
 **Update (2020.06.18)**
 * phh-treble patches is v220
 * updated current BlissROMs sources
