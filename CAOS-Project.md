@@ -188,5 +188,5 @@ go build
 * and more minor edits
 
 ## Bugs
-* excluding fixes, the same as on v216 vanilla 
+* excluding fixes, the same as on AOSP Quack 
 (in some cases doesn't work: broadcasting on TV, calls via BT; offline charging does not work normally; problems with GPS etc etc)
