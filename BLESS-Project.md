@@ -26,7 +26,7 @@ Fully compatible with PHH-Treble patches exclude one low level change: by defaul
 **Update (2020.06.09)**
 * latest changes from v219+
 * updates BlissROMs 12.8 (June SPL)
-* fixed FOD and BT-calls stuff
+* fixed FOD and BT-calls stuff (regression)
 
 **Update (2020.06.05)**
 * treble patches v219+
@@ -72,4 +72,5 @@ Fully compatible with PHH-Treble patches exclude one low level change: by defaul
 * system UI speed up tweak
 * added FM-radio (for test)
 
-BUGS: lags while opening apps (on some devices), another bug-list [is there](https://github.com/BlissRoms/bug_reports/issues/6)
+## Bugs
+* excluding fixes, the same as on all Q GSI (in some cases does not work: broadcasting on TV, calls via BT; offline charging does not work normally for many devices; problems with GPS etc etc)
