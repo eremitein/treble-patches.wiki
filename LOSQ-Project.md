@@ -7,6 +7,20 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)  
 
 ## Changes
+**Update (2020.07.28)**
+* phh-treble patches v221+
+* updated current LineageOS sources
+* Phh Setting moved to bottom of all settings (please don't be scare😄)
+* by default set 0.8x animation speed, added 1.2x animation value
+* reworked speed UI overlays, test them manually on your device for speed/battery improvements
+* disabled some disputable Google components, for sample is fixed overall WiFi speed in the aggregate with GPS + Bluetooth
+added header padding tuning - set top-indent for QS and Settings screen, useful for devices with huge display (now is experimental, not all settings menus support this)
+* Dialer from CAOS: option to set fullscreen contact's photo, small theme fixes, translations
+* Bromite webview updated to v83.0.4103.119
+* also small theme fixes for Messages app
+* some changes for speed up UI
+* lock icon disabled
+
 **Update (2020.06.18)**
 * phh-treble patches is v220
 * updated current LineageOS sources
