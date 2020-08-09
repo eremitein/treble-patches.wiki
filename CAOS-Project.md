@@ -6,6 +6,13 @@
 I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude two low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+**Update (2020.08.08)**
+* August SPL
+* v222+ phh-treble base
+* fixed custom animation values for non English locale
+* new bootanimation (thanks tg user @Syria_droid001)
+* Bromite webview updated to v84.0.4147.121
+
 **Update (2020.07.25)**
 * added QS tiles: volume panel, USB-tethering
 * (again) fixed error when uninstalling some programs (when plugged SD-card with vFAT FS)
