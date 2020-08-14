@@ -7,6 +7,14 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)  
 
 ## Changes
+**Update (2020.08.13)**
+* phh-treble patches v222+
+* updated current LineageOS sources
+* fixed custom animation values for non English locale
+* **added Gapps variants**: used normal webview (no errors to installing Chrome), stock launcher with Google Feed (and without crappy search bar)
+* few changes to reduce consumed resources - more space, more speed, more battery life
+* Bromite webview updated to v84.0.4147.121
+
 **Update (2020.07.28)**
 * phh-treble patches v221+
 * updated current LineageOS sources
