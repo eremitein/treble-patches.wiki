@@ -15,7 +15,7 @@ Fully compatible with PHH-Treble patches exclude one low level change: by defaul
 * Phh Setting moved to bottom of all settings (please don't be scare😄)
 * reworked speed UI overlays, test them manually on your device for speed/battery improvements
 * disabled some disputable Google components, for sample is fixed overall WiFi speed in the aggregate with GPS + Bluetooth
-* added Gapps variants: used normal webview (no errors to installing Chrome), stock launcher with Google Feed (and without crappy search bar)
+* **added Gapps variants:** used normal webview (no errors to installing Chrome), stock launcher with Google Feed (and without crappy search bar)
 * fixed QS tiles editor (don't followed columns number) and reworked QS tiles h-padding
 * few changes to reduce consumed resources - more space, more speed, more battery life
 * Dialer from CAOS: option to set fullscreen contact's photo, small theme fixes, translations
