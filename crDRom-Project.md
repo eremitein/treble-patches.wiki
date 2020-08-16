@@ -7,6 +7,23 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+**Update (2020.08.16)**
+* phh patches v222+
+* current crDroid 6.9 base
+* now mobile networks on MTK should work
+* fix lags on some devices, which in previous build
+* Phh Setting moved to bottom of all settings (please don't be scare😄)
+* reworked speed UI overlays, test them manually on your device for speed/battery improvements
+* disabled some disputable Google components, for sample is fixed overall WiFi speed in the aggregate with GPS + Bluetooth
+* added Gapps variants: used normal webview (no errors to installing Chrome), stock launcher with Google Feed (and without crappy search bar)
+* fixed QS tiles editor (don't followed columns number) and reworked QS tiles h-padding
+* few changes to reduce consumed resources - more space, more speed, more battery life
+* Dialer from CAOS: option to set fullscreen contact's photo, small theme fixes, translations
+* also small theme fixes for Messages app
+* Bromite webview updated to v84.0.4147.121
+* by default set 0.8x animation speed
+(dirty flashing not allowed)
+
 **Update (2020.04.23)**
 * crDroid updates
 * fixed boot issue for some devices
