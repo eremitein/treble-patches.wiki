@@ -7,6 +7,12 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+**Update (2020.08.23)**
+* same base and treble patches
+* added option to set statusbar edges padding
+* fixed cropped font in network traffic monitor
+* fixed SELinux status info (GSI specific)
+
 **Initial release (2020.08.21)**
 * version of phh-treble patches v222+
 * BootleggersROM base is Queue 5.1 Stable
