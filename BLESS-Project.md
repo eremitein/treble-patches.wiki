@@ -7,6 +7,17 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+**Update (2020.08.28)**
+* phh-treble patches v222+
+* current BlissROMs 12.11 sources
+* Snap camera replaced by AOSP Camera2 (for better GSI compatibility)
+* also did a much works for GSI compatibility, 12.11 haven't support ARM32 by default
+* **added Gapps variants**: used normal webview (no errors to installing Chrome), stock launcher with Google Feed (and without crappy search bar)
+* **size of gappsed version is huge!** arm64 2.7GB+, arm 2.1GB+, a64 2GB+
+* few changes to reduce consumed resources - more space, more speed, more battery life
+* set generic nodes for QS system info
+* Bromite webview updated to v84.0.4147.121
+
 **Update (2020.07.25)**
 * Jule SPL
 * Treble patches v221+
