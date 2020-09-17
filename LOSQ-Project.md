@@ -7,6 +7,16 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)  
 
 ## Changes
+**Update (2020.09.17)**
+* September SPL
+* fixed boot on Mi 10
+* removed Updater (useless in GSI)
+* added option to set statusbar edges padding
+* added 3x2 QS tiles sheet
+* have ARM A-only Go (1.5+Gb)
+* default AOSP bootanimation (for more generic)
+* Bromite WebView 85.0.4183.110
+
 **Update (2020.08.13)**
 * phh-treble patches v222+
 * updated current LineageOS sources
