@@ -7,6 +7,18 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+**Update (2020.09.21)**
+* BlissROM version 12.12
+* September SPL
+* fixed boot on Mi 10 (Lite), K30 (Pro)
+* removed Updater (useless in GSI)
+* fixed AOD settings
+* have ARM A-only Go (1.9+Gb)
+* fixed Google cast (mirroring) and AirAudio
+* default AOSP bootanimation (for more generic)
+* fixed cropped charging info on lockscreen
+* Bromite WebView 85.0.4183.110
+
 **Update (2020.08.28)**
 * phh-treble patches v222+
 * current BlissROMs 12.11 sources
