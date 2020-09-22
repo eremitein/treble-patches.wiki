@@ -14,7 +14,7 @@ Fully compatible with PHH-Treble patches exclude one low level change: by defaul
 * removed Updater (useless in GSI)
 * fixed AOD settings
 * have ARM A-only Go (1.9+Gb)
-* fixed Google cast (mirroring) and AirAudio
+* fixed Google cast (audio mirroring) and AirAudio
 * default AOSP bootanimation (for more generic)
 * fixed cropped charging info on lockscreen
 * Bromite WebView 85.0.4183.110
