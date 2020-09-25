@@ -6,6 +6,18 @@
 I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude two low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+**Update (2020.09.24)**
+* September SPL
+* added option to set statusbar edges padding
+* added 3x2 QS tiles sheet
+* replaced Launcher3 with Trebuchet
+* added option to invert navbar buttons order
+* few changes to reduce consumed resources - more space, more speed, more battery life
+* few security changes from GrapheneOS (switched to Cloudflare DNS, increase default max password length to 64 etc)
+* reworked Gappsed variants: used stock launcher & webview, no setup wizard
+* default AOSP bootanimation (for more generic)
+* Bromite WebView 85.0.4183.110
+
 **Update (2020.08.08)**
 * August SPL
 * v222+ phh-treble base
