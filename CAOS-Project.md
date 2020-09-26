@@ -6,6 +6,11 @@
 I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude two low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+**Update (2020.09.25)**
+* major interface speed improvements
+* reworked navbar inversion code (still not ideal, but better then before)
+* reworked Speed UI overlays
+
 **Update (2020.09.24)**
 * September SPL
 * added option to set statusbar edges padding
