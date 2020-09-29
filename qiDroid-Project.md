@@ -7,6 +7,18 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+**Update (2020.09.29)**
+* BootleggersROM version 5.2
+* merged September SPL missing patches
+* added few patches from GrapheneOS
+* enabled LiveDisplay by default
+* fixed boot on Mi 10 (Lite), K30 (Pro)
+* added Russian translation (more than 95%)
+* have ARM A-only Go (1.5+Gb)
+* reworked Speed UI overlays
+* default AOSP bootanimation (for more generic)
+* Bromite WebView 85.0.4183.110
+
 **Update (2020.08.23)**
 * same base and treble patches
 * added option to set statusbar edges padding
