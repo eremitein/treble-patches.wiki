@@ -7,6 +7,17 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+**Update (2020.09.30)**
+* crDroid 6.10
+* September SPL
+* removed Updater (useless in GSI)
+* fixed boot on Mi 10 (Lite), K30 (Pro)
+* major interface speed improvements
+* reworked Speed UI overlays
+* have ARM A-only Go (1.5+Gb)
+* default AOSP bootanimation (for more generic)
+* Bromite WebView 85.0.4183.110
+
 **Update (2020.08.16)**
 * phh patches v222+
 * current crDroid 6.9 base
