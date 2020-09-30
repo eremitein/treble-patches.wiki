@@ -9,7 +9,7 @@ Fully compatible with PHH-Treble patches exclude one low level change: by defaul
 ## Changes
 **Update (2020.09.17)**
 * September SPL
-* fixed boot on Mi 10
+* fixed boot on Mi 10 (Lite), K30 (Pro)
 * removed Updater (useless in GSI)
 * added option to set statusbar edges padding
 * added 3x2 QS tiles sheet
