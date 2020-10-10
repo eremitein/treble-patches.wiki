@@ -2,11 +2,24 @@
 **[All target builds](https://sourceforge.net/projects/treblerom/files/LOSQ)**
 
 ## About
-**LOSQ** is a project which based on [LineageOS](https://github.com/LineageOS) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with all Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as an original Phh AOSP GSI.
-
-Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)  
+**LOSQ** is a project which based on [LineageOS](https://github.com/LineageOS) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with all Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as an original Phh AOSP GSI (fully compatible with PHH-Treble patches)
 
 ## Changes
+**Update (2020.10.10)**
+* latest LineageOS 17.1 sources (October SPL)
+* latest phh treble patches (include Galaxy A71 fix)
+* all builds now have system root 'su' and Superuser, also no "secure" file
+* due to those changes no SafetyNet pass by default, you should set it manually
+* added custom Google Cloud restore option (Settings > Accounts)
+* by default enabled automatic brightness
+* added DT2W support for QIN 2
+* initial Redmi 9 'galahad' overlay
+* added few patches from GrapheneOS
+* major interface speed improvements
+* reworked Speed UI overlays
+* added 4x2 QS tiles sheet
+* Bromite WebView 86.0.4240.73
+
 **Update (2020.09.17)**
 * September SPL
 * fixed boot on Mi 10 (Lite), K30 (Pro)
