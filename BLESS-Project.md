@@ -2,9 +2,16 @@
 **[All target builds](https://sourceforge.net/projects/treblerom/files/BLESS)**
 
 ## About
-**BLESS** is a project which based on [BlissRoms](https://github.com/BlissRoms) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with some Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as original Phh AOSP GSI (fully compatible with PHH-Treble patches)
+**BLESS** is a project which based on [BlissRoms](https://github.com/BlissRoms) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with some Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS), so if you can boot LineageOS GSI, but can't boot BLESS - try to removing that file
 
 ## Changes
+**Update (2020.10.15)**
+* latest phh treble patches
+* latest BlissROM 12.12 sources
+* this release with "secure" file and without su/Superuser (most people [voted](https://t.me/c/1424073104/73033))
+* autobrightness disabled by default again, because some devices stuck on bootanimation (for sample Samsung A70/A71)
+* Bromite WebView 85.0.4183.110 (newest version have bug when downloading something)
+
 **Update (2020.10.13)**
 * latest BlissROM 12.12 sources
 * latest phh treble patches (include Galaxy A71 fix)
