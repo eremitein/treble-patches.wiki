@@ -5,6 +5,15 @@
 **LOSQ** is a project which based on [LineageOS](https://github.com/LineageOS) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with all Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as an original Phh AOSP GSI (fully compatible with PHH-Treble patches)
 
 ## Changes
+**Update (2020.10.17)**
+* latest phh treble patches
+* latest LineageOS 17.1 sources
+* this release with "secure" file and without su/Superuser (most people [voted](https://t.me/c/1424073104/73033))
+* autobrightness disabled by default again, because some devices stuck on bootanimation (for sample Samsung A70/A71)
+* tweaks for Xiaomi Redmi Note 9 'merlin' (audiojack, brightness, fp touches)
+* changed minimal brightness level for Redmi Note 8 Pro
+* Bromite WebView 85.0.4183.110 (newest version have bug when downloading something)
+
 **Update (2020.10.10)**
 * latest LineageOS 17.1 sources (October SPL)
 * latest phh treble patches (include Galaxy A71 fix)
