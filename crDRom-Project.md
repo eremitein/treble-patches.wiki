@@ -11,7 +11,11 @@
 * this release with "secure" file and without su/Superuser (most people [voted](https://t.me/c/1424073104/73033))
 * tweaks for Xiaomi Redmi Note 9 'merlin' (audiojack, brightness, fp touches)
 * changed minimal brightness level for Redmi Note 8 Pro
+* initial Redmi 9 'galahad' overlay
+* added DT2W support for QIN 2
 * by default enabled LiveDisplay
+* added custom Google Cloud restore option (Settings > Accounts)
+* added few patches from GrapheneOS
 * Bromite WebView 85.0.4183.110 (newest version have bug when downloading something)
 
 **Update (2020.09.30)**
