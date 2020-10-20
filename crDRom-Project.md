@@ -2,11 +2,18 @@
 **[All target builds](https://sourceforge.net/projects/treblerom/files/crDRom)**
 
 ## About
-**crDRom** is a project which based on [crDroid](https://github.com/crdroidandroid) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with some Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as original Phh AOSP GSI.
-
-Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)
+**crDRom** is a project which based on [crDroid](https://github.com/crdroidandroid) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with some Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS), so if you can boot LineageOS GSI, but can't boot crDRom - try to removing that file
 
 ## Changes
+**Update (2020.10.19)**
+* latest phh treble patches
+* latest crDroid 6.11 sources
+* this release with "secure" file and without su/Superuser (most people [voted](https://t.me/c/1424073104/73033))
+* tweaks for Xiaomi Redmi Note 9 'merlin' (audiojack, brightness, fp touches)
+* changed minimal brightness level for Redmi Note 8 Pro
+* by default enabled LiveDisplay
+* Bromite WebView 85.0.4183.110 (newest version have bug when downloading something)
+
 **Update (2020.09.30)**
 * crDroid 6.10
 * September SPL
