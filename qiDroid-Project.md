@@ -2,9 +2,7 @@
 **[All target builds](https://sourceforge.net/projects/treblerom/files/qiDroid)**
 
 ## About
-**qiDroid** is a project which based on [BootleggersROM](https://github.com/BootleggersROM) with [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as original Phh AOSP GSI.
-
-Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)
+**qiDroid** is a project which based on [BootleggersROM](https://github.com/BootleggersROM) with [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS), so if you can boot AOSP or LineageOS GSI, but can't boot qiDroid - try to removing that file
 
 ## Changes
 **Update (2020.10.21)**
