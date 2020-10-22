@@ -7,6 +7,18 @@
 Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS)
 
 ## Changes
+**Update (2020.10.21)**
+* latest phh treble patches
+* latest BootleggersROM 5.2 sources
+* up to October SPL (really, all mandatory patches came in September)
+* this release with "secure" file and without su/Superuser (most people [voted](https://t.me/c/1424073104/73033))
+* tweaks for Xiaomi Redmi 9 'lancelot' and Redmi Note 9 'merlin' (audiojack, brightness, fp touches)
+* changed minimal brightness level for Redmi Note 8 Pro
+* initial Redmi 9 'galahad' overlay
+* added DT2W support for QIN 2
+* added custom Google Cloud restore option (Settings > Accounts)
+* Bromite WebView 85.0.4183.110 (newest version have bug when downloading something)
+
 **Update (2020.09.29)**
 * BootleggersROM version 5.2
 * merged September SPL missing patches
