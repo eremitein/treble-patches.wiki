@@ -3,9 +3,27 @@
 
 ## About
 **CAOS** (**C**ustom **A**OSP **OS**) is a project which based on [phhusson](https://github.com/phhusson)'s Treble AOSP GSI.
-I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude two low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS)
+I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude few low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS), so if you can boot AOSP GSI, but can't boot CAOS - try to removing that file
 
 ## Changes
+**Update (2020.10.29)**
+* slightly speed up launcher
+* added System UI Tuner (Display menu)
+* fixed navbar inversion behavior
+
+**Update (2020.10.27)**
+* latest phh treble patches
+* up to October SPL (really, all mandatory patches came in September)
+* this release with "secure" file and without su/Superuser (most people voted)
+* tweaks for Xiaomi Redmi 9 'lancelot' and Redmi Note 9 'merlin' (audiojack, brightness, fp touches)
+* changed minimal brightness level for Redmi Note 8 Pro
+* import OnePlus 8 Pro 'instantnoodlep' overlay
+* initial Redmi 9 'galahad' overlay
+* added DT2W support for QIN 2
+* another navbar inversion option (Phh settings > Misc)
+* added custom Google Cloud restore option (Settings > Accounts)
+* Bromite WebView 85.0.4183.110 (newest version have bug when downloading something)
+
 **Update (2020.09.25)**
 * major interface speed improvements
 * reworked navbar inversion code (still not ideal, but better then before)
