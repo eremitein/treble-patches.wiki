@@ -6,6 +6,78 @@
 I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude few low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS), so if you can boot AOSP GSI, but can't boot CAOS - try to removing that file
 
 ## Changes
+**CAOS R 2020.11.27 (beta3)**
+* added capability to allow tethering to use VPN upstreams
+* added QS tiles: Volume panel, USB-tethering, HeadsUp, Ambient trigger
+* added options to disable network access for selected apps (wifi, mobile, VPN or total)
+* disabled some disputable Google components, for sample is fixed overall WiFi speed in the aggregate with GPS + Bluetooth
+* option to reset battery stats (also to the opening battery stats just tap battery icon)
+* relax AVC level requirement to fix screenrecording on old devices
+* removed DUN requirement for tethering
+* added back 2-button navigation overlay
+* enabled screenshot action for 3-button nav too
+* allow adjusting screen density to smaller sizes
+* many other improvements for speed, performance, stability, security and user experience
+
+**CAOS R 2020.11.17 (beta2)**
+* latest v300i patches
+* reverted sbin folder for magisk
+* added mark as read in SMS notification
+* added call recording in Dialer
+* updated SimpleGallery to 6.17.3+
+* option to customize handle in full gestural navigation mode (change width or total hide)
+* improved screen recorder (stop dot and quality switch)
+* slightly improved speed of laucher's animations
+* Package installer: show current and new version on apk
+* speed up storage by disabling FUSE
+* removed black bottom area for old apps
+* added screenshot sound trigger
+* many other improvements for speed, performance, stability and user experience
+
+**CAOS R 2020.11.13 (beta1)**
+* beta builds if you want test
+* recommend only for users who can boot Roar v300i
+* **changes beside AOSP Roar:**
+* no 'su' root, no superuser
+* added /system/phh/secure
+* stock AOSP sounds replaced with Q Google sounds
+* replaced apps: Camera, Dialer, Messaging, Contacts, Calendar, launcher, keyboard & calculator (from LineageOS 18); Gallery (Simple Gallery)
+* tuning of the status bar, icons more tightly to each other
+* Phh Setting moved to bottom of all settings (please don't be scare😄)
+* slightly changed visual style, color accent Pixel, fixed some visual design flaws
+* added option "Swipe for notifications" for fingerprint scanner
+* DPI change setting is now in the "Display" section
+* IMEI info is hidden under each available SIM card
+* added 0.2x, 0.8x & 1.2x to the animation speed selection menu (default set to the 0.8x)
+* added the Recovery option to the reboot menu
+* appends app name to the screenshot filename
+* for Mi A2 Lite, LTE is set by default
+* added display of SELinux status in Settings
+* turned off the indicator flashing when the battery level is low
+* added an custom options in the Display menu to choise color of accent (added much), font (also added much fonts), icons style/shape, dark theme colors, statusbar padding, QS alpha, QS layout, UI speed/powersaving
+* in stock camera removed HAL3 green artefacts which exist on Xiaomi devices
+* fixed status info of security patches (system and vendor)
+* in launcher added double tap for screen-off gesture
+* on battery saver auto dark mode disabled, you can choise light/dark theme
+* removed annoying build number in QS footer
+* added doubletap-to-sleep on lockscreen
+* OOS style switches (picked from HavocOS)
+* added custom Google Cloud restore option (Settings > Accounts)
+* fixed error when uninstalling some programs (which used SD-card)
+* added option to invert navbar buttons order (in Phh settings > Misc)
+* tweaks for Xiaomi Redmi 9 'lancelot' and Redmi Note 9 'merlin' (audiojack, brightness, fp touches)
+* changed minimal brightness level for Redmi Note 8 Pro
+* import OnePlus 8 Pro 'instantnoodlep' overlay
+* initial Redmi 9 'galahad' overlay
+* added System UI Tuner (Display menu)
+* disabled suggestions on Settings main screen
+* removed ugly divider lines in Settings UI
+* added additional CLI utils: 7z, ntfs-3g
+* added DT2W support for QIN 2
+* updated Redmi 6 Pro overlay
+* lock icon disabled
+* and other bug-fixes and improvements
+
 **Update (2020.10.29)**
 * slightly speed up launcher
 * added System UI Tuner (Display menu)
