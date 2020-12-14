@@ -6,6 +6,28 @@
 I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude few low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS), so if you can boot AOSP GSI, but can't boot CAOS - try to removing that file
 
 ## Changes
+**CAOS R 2020.12.13 (beta4)**
+* latest Treble base v300j
+* included post-v300j patches, so should be fixed hotspot for MTK/Exynos devices; disabled console debug notification; included Realme C2/C3 fixes for audiojack and brightness
+* **specific changes beside AOSP Roar:**
+* all builds can be mounted as RW by-default
+* added patches for HUAWEI USSD and call muting
+* initial overlays for Redmi Note 9S/Pro ('curtana' and 'joyeuse')
+* reworked overlay for Redmi 9 'galahad' - added (auto)brightness arrays and other fixes
+* tweaks for Xiaomi Redmi 'angelican' and 'dandelion' (brightness, audiojack)
+* imported overlays for Nokia 5.1 and Umidigi A3S from master branch
+* reworked offline charger patch, need test (on my device at least screen blanked and no more loops)
+* DeskClock replaced to Lineage 18.1 variant (AOSP have weird bug when sounds triggered with alarm notification)
+* in Treble app added option to set debug.sf.latch_unsignaled, which can help to fix UI animation lags
+* reworked NFC tile patches, need test
+* in custom settings added rounded corners tuning
+* option for gestures to set back swipe height
+* reworked QS tiles overlays for Android 11
+* **GAPPS changes**
+* image sizes around: arm64 2.8Gb, arm 1.9Gb, a64 1.8Gb
+* removed many Google apps, which you can easy get from Play Store
+* default launcher is Trebuchet
+
 **CAOS R 2020.11.27 (beta3)**
 * added capability to allow tethering to use VPN upstreams
 * added QS tiles: Volume panel, USB-tethering, HeadsUp, Ambient trigger
