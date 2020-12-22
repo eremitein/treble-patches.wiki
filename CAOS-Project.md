@@ -6,6 +6,19 @@
 I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude few low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS), so if you can boot AOSP GSI, but can't boot CAOS - try to removing that file
 
 ## Changes
+**CAOS R 2020.12.21 (beta5)**
+* latest Treble base v300j+
+* **added enhanced dynamic root (Z)** you can enable/disable superuser root without rebooting and with read-only system and even pass SafetyNet (see [video](https://t.me/phhtreble/440744)). so, it should work on all treble devices
+* **removed "secure" file /!\\** if you need passing SafetyNet do that (better if you do it before logging to the Google account and tuning phone): in Phh Settings enable SuperUser and then hit "Add secure file" (allow root access for that), reboot device to recovery and wipe or format data. possible two problematic cases: (a) if phone doesn't boot then your phone not able using that method (weird treble base?), flash GSI again and try to find another way to passing SafetyNet (b) phone booted but still not pass SafetyNet - well, maybe your system not writable or treble base not compatible with CTS passing
+* also added new options in Phh Settings: switch to enable cgroup freezer, and switch to use FUSE storage layer (try it if you have any problem with SD-card, e.g. low speed)
+* force HAL1 for predefined package list (vendor.camera.hal1.packagelist prop)
+* removed screenshot icon from global actions
+* added QS tile mobile data switcher
+* fixed USB quick dialog
+* touch response optimizations
+* reworked NFC tile (again lol)
+* many other improvements for speed, performance, stability, security and user experience
+
 **CAOS R 2020.12.13 (beta4)**
 * latest Treble base v300j
 * included post-v300j patches, so should be fixed hotspot for MTK/Exynos devices; disabled console debug notification; included Realme C2/C3 fixes for audiojack and brightness
