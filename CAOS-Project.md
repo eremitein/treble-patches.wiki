@@ -14,7 +14,7 @@ I began it because original project have not only pros (stability, speed, suppor
 * in vanilla added FOSS Browser
 * removed touch improvement patches, seems some devices have regression
 * FUSE storage layer enabled by default (AOSP behavior, disable it in Phh Settings if you have storage low speed)
-* added fixes for Redmi Note 9S 'joyeuse' (for audio, Netflix and fp touches)
+* added fixes for Redmi Note 9 Pro 'joyeuse' (for audio, Netflix and fp touches)
 * updates from LineageOS apps
 
 **CAOS R 2020.12.21 (beta5)**
