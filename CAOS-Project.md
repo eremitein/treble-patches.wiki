@@ -6,6 +6,17 @@
 I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude few low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS), so if you can boot AOSP GSI, but can't boot CAOS - try to removing that file
 
 ## Changes
+**CAOS R 2020.12.25 (beta6)**
+* fixed SuperUser root (was race condition, now works stable)
+* fixed custom options in Display menu, no more resets after reboot
+* restored one-click to add/remove tiles
+* added Styles & Wallpapers
+* in vanilla added FOSS Browser
+* removed touch improvement patches, seems some devices have regression
+* FUSE storage layer enabled by default (AOSP behavior, disable it in Phh Settings if you have storage low speed)
+* added fixes for Redmi Note 9S 'joyeuse' (for audio, Netflix and fp touches)
+* updates from LineageOS apps
+
 **CAOS R 2020.12.21 (beta5)**
 * latest Treble base v300j+
 * **added enhanced dynamic root (Z)** you can enable/disable superuser root without rebooting and with read-only system and even pass SafetyNet (see [video](https://t.me/phhtreble/440744)). so, it should work on all treble devices
