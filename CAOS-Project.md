@@ -3,9 +3,19 @@
 
 ## About
 **CAOS** (**C**ustom **A**OSP **OS**) is a project which based on [phhusson](https://github.com/phhusson)'s Treble AOSP GSI.
-I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude few low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS), so if you can boot AOSP GSI, but can't boot CAOS - try to removing that file
+I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude few low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS), so if you can boot AOSP GSI, but can't boot CAOS - try to removing that file (and this is only about Android 10 builds, for Android 11 read changelogs)
 
 ## Changes
+**CAOS R 2021.01.10 (beta7)**
+* January 2021 SPL and latest v300l treble patches
+* added new flexible variant of SafetyNet helper (Phh settings > Misc), you can using it without reboot, with system read-only and even without root ([video here](https://t.me/phhtreble/449085)); use it before login to the Google account; this is beta option so send reports me if you have issues with it - but should works for many devices, especially if device had SafetyNet with secure file
+(btw file with commands for safetynet stored in /sdcard/phh/secure - you can modify it, you can even put Pixel props there. i hope i gave for all users universal solution)
+* all builds now in un-sparse format, raw ext4 image - you can easy mount it and modify
+* added option Screenshot with three finger swipe gesture
+* in launcher "Clear all" button moved down
+* fixed Cam2API switcher for some devices
+* updated Chromium WebView to 87.0.4280.101 (from LineageOS 18.1)
+
 **CAOS R 2020.12.25 (beta6)**
 * fixed SuperUser root (was race condition, now works stable)
 * fixed custom options in Display menu, no more resets after reboot
