@@ -6,6 +6,17 @@
 I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude few low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS), so if you can boot AOSP GSI, but can't boot CAOS - try to removing that file (and this is only about Android 10 builds, for Android 11 read changelogs)
 
 ## Changes
+**CAOS R 2021.01.17 (beta8)**
+* implemented new workaround for SafetyNet passing, should help for many devices (used solution by **kdrag0n**)
+* set dynamic root services disabled by default, maybe can help for Magisk modules which using /system/xbin folder as mount point
+* added replacement for InitD, you can put commands in /sdcard/phh/run and enable AutoRun option in Phh Settings
+* fixed bug in launcher, when fullscreen apps with forced landscape mode had gesture pill on the side faces
+* added one more patch for the fixing screen recorder on some devices
+* allow snoozing SD card notification unconditionally
+* patch for fixing renaming file and moving files issue in MTP
+* added initial overlay for Realme C2 'RMX1941' with fixed power profile and improved (auto)brightness
+* few other improvements for stability and security (upstream AOSP bugfixes)
+
 **CAOS R 2021.01.10 (beta7)**
 * January 2021 SPL and latest v300l treble patches
 * added new flexible variant of SafetyNet helper (Phh settings > Misc), you can using it without reboot, with system read-only and even without root ([video here](https://t.me/phhtreble/449085)); use it before login to the Google account; this is beta option so send reports me if you have issues with it - but should works for many devices, especially if device had SafetyNet with secure file
