@@ -6,6 +6,16 @@
 I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude few low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS), so if you can boot AOSP GSI, but can't boot CAOS - try to removing that file (and this is only about Android 10 builds, for Android 11 read changelogs)
 
 ## Changes
+**CAOS R 2021.02.19 (beta10)**
+* updated phh treble base
+* updated TrebleApp
+* reverted back apps network restriction option
+* fixed media sound policy for A-only (thx HamiDo)
+* added patch for PiP mode on lowram devices (coop with AkiraNoSushi)
+* for 'daisy' default mobile network mode changed from 21 to 9
+* added Go Gapps builds
+* and in Gappsed builds added Gboard
+
 **CAOS R 2021.02.09 (beta9)**
 * February SPL
 * v300m phh patches
