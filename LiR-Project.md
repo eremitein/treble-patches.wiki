@@ -6,24 +6,27 @@
 
 ## Changes
 **First build 2021.02.21 (beta1)**
-* actual LineageOS 18.1 sources
+* actual LineageOS **18.1** sources
 * latest v300m+ phh treble patches
 * **changes beside LineageOS by Andy Yan:**
-* added enhanced dynamic root (Z) you can enable/disable superuser root without rebooting and with read-only system and even pass SafetyNet (see [video](https://t.me/phhtreble/440744)). so, it should work on all treble devices
+* Phh Setting moved to bottom of all settings (please don't be scare😄)
+* all builds can be mounted as RW by-default (no shared blocks). also in un-sparse format, raw ext4 image - you can easy mount it and modify
+* **added enhanced dynamic root (Z)** you can enable/disable superuser root without rebooting and with read-only system and even pass SafetyNet (see [video](https://t.me/phhtreble/440744)). so, it should work on all treble devices
 * **added new flexible variant of SafetyNet helper** (Phh settings > Misc), you can using it without reboot, with system read-only and even without root ([video here](https://t.me/phhtreble/449085)); use it before login to the Google account; should works for many devices, especially if device had SafetyNet with secure file (btw file with commands for safetynet stored in /sdcard/phh/secure - you can modify it, you can even put Pixel props there. i hope i gave for all users universal solution)
 * **added replacement for InitD**, you can put commands in /sdcard/phh/run and enable AutoRun option in Phh Settings
 * also added new options in Phh Settings: switch for cgroup freezer, disable logging, autobrightness overlay
-* added camera fix for some vndk28-lite devices (now camera works on Xiaomi Mi A2 Lite)
-* fixed media sound policy for A-only (thx HamiDo)
+* **added camera fix for some vndk28-lite devices** (now camera works on Xiaomi Mi A2 Lite)
+* **fixed media sound policy for A-only (thx HamiDo)**
 * added patch for PiP mode on lowram devices (coop with AkiraNoSushi)
-* extendent mobile network menu
-* added screenshot quick delete button
 * fixed bug in launcher, when fullscreen apps with forced landscape mode had gesture pill on the side faces
 * patch for fixing renaming file and moving files issue in MTP
+* fix for HAL3 vendor prop (cam2api option in Phh Settings)
+* selinux adb rule for some MTK devices
+* extendent mobile network menu
+* added screenshot quick delete button
 * added initial overlay for Realme C2 'RMX1941' with fixed power profile and improved (auto)brightness
 * added option Screenshot with three finger swipe gesture
 * in launcher "Clear all" button moved down
-* Phh Setting moved to bottom of all settings (please don't be scare😄)
 * stock AOSP sounds replaced with Q Google sounds
 * Gallery2 replaced with SimpleGallery
 * tuning of the status bar, icons more tightly to each other
@@ -71,7 +74,7 @@
 * tweaks for Xiaomi Redmi 'angelican' and 'dandelion' (brightness, audiojack)
 * force HAL1 for predefined package list (vendor.camera.hal1.packagelist prop)
 * removed screenshot icon from global actions
-* fixed USB quick dialog
+* fixed USB options quick dialog
 * restored one-click to add/remove tiles
 * added fixes for Redmi Note 9 Pro 'joyeuse' (for audio, Netflix and fp touches)
 * other improvements for speed, performance, stability and user experience
