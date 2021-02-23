@@ -6,11 +6,11 @@
 
 ## Changes
 **First build 2021.02.21 (beta1)**
-* actual LineageOS **18.1** sources
+* actual **LineageOS 18.1** sources
 * latest v300m+ phh treble patches
 * **changes beside LineageOS by Andy Yan:**
 * Phh Setting moved to bottom of all settings (please don't be scare😄)
-* all builds can be mounted as RW by-default (no shared blocks). also in un-sparse format, raw ext4 image - you can easy mount it and modify
+* all builds can be mounted as RW by-default (no shared blocks); also un-sparse format, raw ext4 image - you can easy mount it and modify
 * **added enhanced dynamic root (Z)** you can enable/disable superuser root without rebooting and with read-only system and even pass SafetyNet (see [video](https://t.me/phhtreble/440744)). so, it should work on all treble devices
 * **added new flexible variant of SafetyNet helper** (Phh settings > Misc), you can using it without reboot, with system read-only and even without root ([video here](https://t.me/phhtreble/449085)); use it before login to the Google account; should works for many devices, especially if device had SafetyNet with secure file (btw file with commands for safetynet stored in /sdcard/phh/secure - you can modify it, you can even put Pixel props there. i hope i gave for all users universal solution)
 * **added replacement for InitD**, you can put commands in /sdcard/phh/run and enable AutoRun option in Phh Settings
@@ -24,6 +24,7 @@
 * selinux adb rule for some MTK devices
 * extendent mobile network menu
 * added screenshot quick delete button
+* network speed indicator with some changes for notched devices
 * added initial overlay for Realme C2 'RMX1941' with fixed power profile and improved (auto)brightness
 * added option Screenshot with three finger swipe gesture
 * in launcher "Clear all" button moved down
