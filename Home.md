@@ -1,13 +1,15 @@
 ## **Welcome to my personal projects area**
 
 
-[**CAOS**](https://github.com/eremitein/treble-patches/wiki/CAOS-Project) is a project based on phhusson's AOSP GSI
+[**CAOS**](https://github.com/eremitein/treble-patches/wiki/CAOS-Project) is a project based on phhusson's AOSP Q/R GSI
 
-[**LOSQ**](https://github.com/eremitein/treble-patches/wiki/LOSQ-Project) is a project based on LineageOS
+[**LiR**](https://github.com/eremitein/treble-patches/wiki/LiR-Project) is a project based on LineageOS 18.1
 
-[**BLESS**](https://github.com/eremitein/treble-patches/wiki/BLESS-Project) is a project based on BlissROMs
+[**LOSQ**](https://github.com/eremitein/treble-patches/wiki/LOSQ-Project) is a project based on LineageOS 17.1
 
-[**crDRom**](https://github.com/eremitein/treble-patches/wiki/crDRom-Project) is a project based on crDroid
+[**BLESS**](https://github.com/eremitein/treble-patches/wiki/BLESS-Project) is a project based on BlissROMs Q
 
-[**qiDroid**](https://github.com/eremitein/treble-patches/wiki/qiDroid-Project) is a project based on BootleggersROM
+[**crDRom**](https://github.com/eremitein/treble-patches/wiki/crDRom-Project) is a project based on crDroid Q
+
+[**qiDroid**](https://github.com/eremitein/treble-patches/wiki/qiDroid-Project) is a project based on BootleggersROM Q
 
