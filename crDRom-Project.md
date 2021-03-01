@@ -2,9 +2,67 @@
 **[All target builds](https://sourceforge.net/projects/treblerom/files/crDRom)**
 
 ## About
-**crDRom** is a project which based on [crDroid](https://github.com/crdroidandroid) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with some Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS), so if you can boot LineageOS GSI, but can't boot crDRom - try to removing that file
+**crDRom** is a project which based on [crDroid](https://github.com/crdroidandroid) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with some Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS), so if you can boot LineageOS GSI, but can't boot crDRom - try to removing that file (and this is only about Android 10 builds, for Android 11 read changelogs)
 
 ## Changes
+**crDRom R 2021.02.28 (beta1)**
+* beta builds if you want test
+* recommend only for users who can boot Roar v300m or LineageOS 18.1 v300m
+* actual **crDroid 7.3** sources
+* latest v300m+ phh treble patches
+* Phh Setting moved to bottom of all settings (please don't be scare😄)
+* all builds can be mounted as RW by-default (no shared blocks); also un-sparse format, raw ext4 image - you can easy mount it and modify
+* **added enhanced dynamic root (Z)** you can enable/disable superuser root without rebooting and with read-only system and even pass SafetyNet (see [video](https://t.me/phhtreble/440744)). so, it should work on all treble devices
+* **added new flexible variant of SafetyNet helper** (Phh settings > Misc), you can using it without reboot, with system read-only and even without root ([video here](https://t.me/phhtreble/449085)); use it before login to the Google account; should works for many devices, especially if device had SafetyNet with secure file (btw file with commands for safetynet stored in /sdcard/phh/secure - you can modify it, you can even put Pixel props there. i hope i gave for all users universal solution)
+* **added replacement for InitD**, you can put commands in /sdcard/phh/run and enable AutoRun option in Phh Settings
+* also added new options in Phh Settings: switch for cgroup freezer, disable logging, autobrightness overlay
+* **added camera fix for some vndk28-lite devices** (now camera works on Xiaomi Mi A2 Lite)
+* **fixed media sound policy for A-only (thx HamiDo)**
+* patch for fixing renaming file and moving files issue in MTP
+* fix for HAL3 vendor prop (cam2api option in Phh Settings)
+* selinux adb rule for some MTK devices
+* extended mobile network menu
+* added initial overlay for Realme C2 'RMX1941' with fixed power profile and improved (auto)brightness
+* stock AOSP sounds replaced with Q Google sounds
+* tuning of the status bar, icons more tightly to each other
+* added option "Swipe for notifications" for fingerprint scanner
+* DPI change setting is now in the "Display" section
+* IMEI info is hidden under each available SIM card
+* for Mi A2 Lite, LTE is set by default
+* turned off the indicator flashing when the battery level is low
+* added an custom options in the Display menu: statusbar icon spacing, UI speed/powersaving
+* in stock camera removed HAL3 green artefacts which exist on Xiaomi devices
+* fixed status info of security patches (system and vendor)
+* on battery saver auto dark mode disabled, you can choise light/dark theme
+* added custom Google Cloud restore option (Settings > Accounts)
+* tweaks for Xiaomi Redmi 9 'lancelot' and Redmi Note 9 'merlin' (audiojack, brightness, fp touches)
+* changed minimal brightness level for Redmi Note 8 Pro
+* import OnePlus 8 Pro 'instantnoodlep' overlay
+* initial Redmi 9 'galahad' overlay
+* removed ugly divider lines in Settings UI
+* added DT2W support for QIN 2
+* updated Redmi 6 Pro overlay
+* reverted sbin folder for Magisk
+* added call recording in Dialer
+* stock Gallery2 replaced with SimpleGallery
+* slightly improved speed of laucher's animations
+* Package installer: show current and new version on apk
+* disabled some disputable Google components, for sample is fixed overall WiFi speed in the aggregate with GPS + Bluetooth
+* reworked offline charger patch, need test (on my device at least screen blanked and no more loops)
+* initial overlays for Redmi Note 9S/Pro ('curtana' and 'joyeuse')
+* reworked overlay for Redmi 9 'galahad' - added (auto)brightness arrays and other fixes
+* tweaks for Xiaomi Redmi 'angelican' and 'dandelion' (brightness, audiojack)
+* force HAL1 for predefined package list (vendor.camera.hal1.packagelist prop)
+* removed screenshot icon from global actions
+* fixed USB options quick dialog
+* added fixes for Redmi Note 9 Pro 'joyeuse' (for audio, Netflix and fp touches)
+* other improvements for speed, performance, stability and user experience
+* **GAPPS changes**
+* image sizes around: arm64 3Gb, arm 2Gb, a64 1.9Gb
+* removed many Google apps, which you can easy get from Play Store
+* default launcher is stock one
+* **added Go Gapps builds too**
+
 **Update (2020.10.19)**
 * latest phh treble patches
 * latest crDroid 6.11 sources
