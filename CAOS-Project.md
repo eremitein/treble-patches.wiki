@@ -6,6 +6,18 @@
 I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude few low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS), so if you can boot AOSP GSI, but can't boot CAOS - try to removing that file (and this is only about Android 10 builds, for Android 11 read changelogs)
 
 ## Changes
+**CAOS R 2021.03.09 (beta11)**
+* March SPL
+* phh v302 patches
+* included Magisk sbin PATH support
+* reworked dynamic root to avoid any conflicts with Magisk and other system modding apps
+* included patch to the allow audio for external screen recorders
+* added options to the control DT2S on lockscreen and statusbar
+* in stock Dialer added option to set fullscreen photo
+* added option to disable notification headers
+* added QS tiles 5x3 overlay
+* interface speed up
+
 **CAOS R 2021.02.19 (beta10)**
 * updated phh treble base
 * updated TrebleApp
