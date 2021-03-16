@@ -5,6 +5,20 @@
 **crDRom** is a project which based on [crDroid](https://github.com/crdroidandroid) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with some Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude one low level change: by default exist file /system/phh/secure (for Google Certification PASS), so if you can boot LineageOS GSI, but can't boot crDRom - try to removing that file (and this is only about Android 10 builds, for Android 11 read changelogs)
 
 ## Changes
+**crDRom R 21.03.15 (beta2)**
+* phh v302+ treble patches
+* March SPL, latest crDroid 7.4 source
+* dirty update not allowed, use clean install method
+* reworked dynamic root to avoid any conflicts with Magisk and other system modding apps
+* included Magisk sbin PATH support, no need any external fixes - if Magisk can work on your device then just flash it
+* added new option in Phh Settings to the spoof device as Pixel 5 - if SafetyNet option can't help you pass Google certification, then you can try disable it and enable "Spoof Pixel 5"
+* fixed "Ok Google" assistant, which was broken with [this](https://github.com/crdroidandroid/android_frameworks_base/commit/5eb8ec3d6edfd2719c449c1b3244419b3d740579) and [that](https://github.com/crdroidandroid/android_frameworks_base/commit/07e1652b4775c16ce22d6e0ffb864ad8703c4490)
+* added custom options in the Display menu: dark themes, statusbar padding, rounded corners tuning
+* included patch to the allow audio for external screen recorders 
+* in stock Dialer added option to set fullscreen photo
+* normalized ugly recent actions button of launcher
+* added option to disable notification headers
+
 **crDRom R 2021.02.28 (beta1)**
 * beta builds if you want test
 * recommend only for users who can boot Roar v300m or LineageOS 18.1 v300m
