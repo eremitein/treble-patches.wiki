@@ -5,6 +5,19 @@
 **LiR** is a project which based on [LineageOS](https://github.com/LineageOS) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with all Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches. Haves dynamic root which can be activated/deactivated without reboot - 'su' binary and SuperUser app (can works on all devices even with system read-only). Also haves dynamic SafetyNet helper but it compatible not with all devices
 
 ## Changes
+LiR 2021.03.18 (beta2)
+* March SPL
+* phh treble patches v302+
+* reworked dynamic root to avoid any conflicts with Magisk and other system modding apps
+* included Magisk sbin PATH support, no need any external fixes - if Magisk can work on your device then just flash it
+* added new option in Phh Settings to the spoof device as Pixel 5 - if SafetyNet option can't help you pass Google certification, then you can try disable it and enable "Spoof Pixel 5"
+* reworked overlays and added some UI performance tweaks for 'curtana' & 'joyeuse' 
+* included patch to the allow audio for external screen recorders
+* in stock Dialer added option to set fullscreen photo
+* added option to disable notification headers
+* added QS tiles 5x3 overlay
+* interface speed up
+
 **First build 2021.02.21 (beta1)**
 * actual **LineageOS 18.1** sources
 * latest v300m+ phh treble patches
