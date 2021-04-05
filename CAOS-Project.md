@@ -6,6 +6,15 @@
 I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches exclude few low level changes: no root app, no "su" binary in system; by default exist file /system/phh/secure (for Google Certification PASS), so if you can boot AOSP GSI, but can't boot CAOS - try to removing that file (and this is only about Android 10 builds, for Android 11 read changelogs)
 
 ## Changes
+**CAOS R 2021.04.03 (beta13)**
+* still March SPL
+* latest v303 phh patches
+* added treble app to the allow-in-power-save list (to fix sounds in calls)
+* tweaks and overlay changes for 'lavender' Redmi Note 7
+* fixed led bug when battery is lower 15%
+* set 0.5x animation scale as default
+* new system optimizations
+
 **CAOS R 2021.03.25 (beta12)**
 * phh v302+ patches
 * added new option in Phh Settings to the spoof device as Pixel 5. now we have three ways to pass SafetyNet:
