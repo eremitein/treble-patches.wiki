@@ -1,11 +1,13 @@
 ## **Welcome to my personal projects area**
 
 
-[**CAOS**](https://github.com/eremitein/treble-patches/wiki/CAOS-Project) is a project based on phhusson's AOSP Q/R GSI
+[**CAOS**](https://github.com/eremitein/treble-patches/wiki/CAOS-Project) is a project based on phhusson's AOSP Q GSI
 
-[**LiR**](https://github.com/eremitein/treble-patches/wiki/LiR-Project) is a project based on LineageOS 18.1
+[**CAOS11**](https://github.com/eremitein/treble-patches/wiki/CAOS-Project) is a project based on phhusson's AOSP R GSI
 
 [**LOSQ**](https://github.com/eremitein/treble-patches/wiki/LOSQ-Project) is a project based on LineageOS 17.1
+
+[**LiR**](https://github.com/eremitein/treble-patches/wiki/LiR-Project) is a project based on LineageOS 18.1
 
 [**BLESS**](https://github.com/eremitein/treble-patches/wiki/BLESS-Project) is a project based on BlissROMs Q
 
