@@ -3,7 +3,7 @@
 
 [**CAOS**](https://github.com/eremitein/treble-patches/wiki/CAOS-Project) is a project based on phhusson's AOSP Q GSI
 
-[**CAOS11**](https://github.com/eremitein/treble-patches/wiki/CAOS-Project) is a project based on phhusson's AOSP R GSI
+[**CAOS11**](https://github.com/eremitein/treble-patches/wiki/CAOS11-Project) is a project based on phhusson's AOSP R GSI
 
 [**LOSQ**](https://github.com/eremitein/treble-patches/wiki/LOSQ-Project) is a project based on LineageOS 17.1
 
