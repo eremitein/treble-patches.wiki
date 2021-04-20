@@ -16,6 +16,7 @@ I began it because original project have not only pros (stability, speed, suppor
 * **folder for scripts moved from /sdcard/phh to the /data/adb/phh**
 * separated vendor apps & overlays disabling prop, you can still using old phh's variant or custom new one in Phh settings
 * reworked NFC tile behavior, again was taken from GrapheneOS (hope it works)
+* disable extra StrictMode features for userdebug builds
 * in Gapps/Go Gapps builds added Digital Wellbeing
 * renamed autobrightness overlay to match phh style
 * recovery title removed from restarting message
