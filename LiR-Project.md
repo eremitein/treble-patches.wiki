@@ -2,9 +2,31 @@
 **[All target builds](https://sourceforge.net/projects/treblerom/files/LiR)**
 
 ## About
-**LiR** is a project which based on [LineageOS](https://github.com/LineageOS) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with all Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches. Has dynamic root which can be activated/deactivated without reboot - 'su' binary and SuperUser app (can works on all devices even with system read-only). Also has dynamic SafetyNet helper but it compatible not with all devices
+**LiR** is a project which based on [LineageOS](https://github.com/LineageOS) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with all Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches. Has dynamic root which can be activated/deactivated without reboot - 'su' binary and SuperUser app (can works on all devices even with system read-only). Also has dynamic SafetyNet helper (but it compatible with not all devices), users have four ways to pass SafetyNet: **a**. just enable SafetyNet option (recommended) **b**. disable SafetyNet and enable "Spoof Pixel 5" then reboot **c**. enable both options and reboot **d**. mount system as RW and create empty file /system/phh/secure (legacy method)
 
 ## Changes
+**LiR 2021.04.23**
+* phh treble patches v306
+* April Security patch level
+* **reworked dynamic root, now it fully compatible with Termux**
+* **folder for scripts moved from /sdcard/phh to the /data/adb/phh**
+* reworked SafetyNet helper, now we have four ways to pass SafetyNet: **a**. just enable SafetyNet option (recommended) **b**. disable SafetyNet and enable "Spoof Pixel 5" then reboot **c**. enable both options and reboot **d**. mount system as RW and create empty file /system/phh/secure (legacy method)
+* added separated Phh settings option to disabling vendor apps and overlays (you can still using old phh's variant or custom new one)
+* added treble app to the allow-in-power-save list (to fix sounds in calls)
+* tweaks and overlay changes for 'lavender' Redmi Note 7
+* disable extra StrictMode features for userdebug builds
+* fixed (again) network traffic for notched devices
+* added power off option to the QS Reboot tile
+* added fix for Sony Xperia X notifications led
+* new offline charger fix, can help for some devices
+* increased low video bitrate for screen recorder to the 4Mbps
+* fixed abnormal wake up caused by WifiConnectivityManager
+* renamed autobrightness overlay to match phh style
+* added 30 & 32dp rounded corners overlays
+* set 0.5x animation scale as default
+* set in build.prop 'user' type build
+* overall system optimization
+
 **LiR 2021.03.18 (beta2)**
 * March SPL
 * phh treble patches v302+
