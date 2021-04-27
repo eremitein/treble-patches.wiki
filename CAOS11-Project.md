@@ -6,18 +6,19 @@
 I began it because original project have not only pros (stability, speed, support) but also some issues and limitations - pure AOSP code have some bugs / haven't much useful things and it's a hard way pulling it. So i did this fork. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches. Has dynamic root which can be activated/deactivated without reboot - 'su' binary and SuperUser app (can works on all devices even with system read-only). Also has dynamic SafetyNet helper (but it compatible not with all devices), users have four ways to pass SafetyNet:
 **a.** just enable SafetyNet option (recommended)
 **b.** disable SafetyNet and enable "Spoof Pixel 5" then reboot
-**c.** enable both options and remove first three lines in /sdcard/phh/secure then reboot
-**d.** mount system as RW and create empty file /system/phh/secure (legacy method), and in the Recovery do Wipe Data
+**c.** enable both options and reboot
+**d.** mount system as RW and create empty file /system/phh/secure (legacy method), and in the Recovery do Wipe or Format Data
 
 ## Changes
-**CAOS R 2021.04.19**
-* phh treble patches v305+
-* **rework dynamic root, now it fully compatible with Termux**
+**CAOS R 2021.04.24**
+* phh treble patches v306
+* **reworked dynamic root, now it fully compatible with Termux**
 * **folder for scripts moved from /sdcard/phh to the /data/adb/phh**
+* reworked SafetyNet helper, now we have four ways to pass SafetyNet: **a**. just enable SafetyNet option (recommended) **b**. disable SafetyNet and enable "Spoof Pixel 5" then reboot **c**. enable both options and reboot **d**. mount system as RW and create empty file /system/phh/secure (legacy method)
 * separated vendor apps & overlays disabling prop, you can still using old phh's variant or custom new one in Phh settings
 * reworked NFC tile behavior, again was taken from GrapheneOS (hope it works)
 * disable extra StrictMode features for userdebug builds
-* in Gapps/Go Gapps builds added Digital Wellbeing
+* in Gapps/Go Gapps builds added Digital Wellbeing (nope, still not)
 * renamed autobrightness overlay to match phh style
 * recovery title removed from restarting message
 * set in build.prop 'user' type build
