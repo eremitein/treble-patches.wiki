@@ -20,7 +20,6 @@
 * added fix for Sony Xperia X notifications led
 * new offline charger fix, can help for some devices
 * increased low video bitrate for screen recorder to the 4Mbps
-* fixed abnormal wake up caused by WifiConnectivityManager
 * renamed autobrightness overlay to match phh style
 * added 30 & 32dp rounded corners overlays
 * set 0.5x animation scale as default
@@ -119,3 +118,6 @@
 * removed many Google apps, which you can easy get from Play Store
 * default launcher is Trebuchet
 * **added Go Gapps builds too**
+
+## Bugs
+* excluding fixes, the same as on all R GSI (in some cases does not work: broadcasting on TV, calls via BT; offline charging does not work normally for many devices etc etc)
