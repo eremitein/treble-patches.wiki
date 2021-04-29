@@ -13,5 +13,7 @@
 
 [**crDRom**](https://github.com/eremitein/treble-patches/wiki/crDRom-Project) is a project based on crDroid Q
 
+[**crDRom11**](https://github.com/eremitein/treble-patches/wiki/crDRom11-Project) is a project based on crDroid R
+
 [**qiDroid**](https://github.com/eremitein/treble-patches/wiki/qiDroid-Project) is a project based on BootleggersROM Q
 
