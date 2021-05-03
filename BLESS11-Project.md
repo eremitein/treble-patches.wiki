@@ -9,7 +9,7 @@
 **d.** mount system as RW and create empty file /system/phh/secure (legacy method), and in the Recovery do Wipe or Format Data
 
 ## Changes
-**BLESS R 2021.04.02 (beta2)**
+**BLESS R 2021.05.02 (beta2)**
 * v306 phh treble patches
 * actual **BlissROM 14.2 base** sources (_keep in mind - BlissROMs still moving from LineageOS to only AOSP base_)
 * in Gapps/Go Gapps builds added Digital Wellbeing (_need test_)
