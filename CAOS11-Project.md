@@ -10,6 +10,18 @@ I began it because original project have not only pros (stability, speed, suppor
 **d.** mount system as RW and create empty file /system/phh/secure (legacy method), and in the Recovery do Wipe or Format Data
 
 ## Changes
+**CAOS R 2021.05.07**
+* SPL 5 May 2021
+* phh treble patches v307
+* fixed (_my fault_) WiFi hotspot for some devices, like EMUI8
+* added zero sensitivity for back swipe gesture
+* fixed clock ":" colon on the lockscreen
+* updated PixelProps to May SPL
+* removed patch for user build
+* disabled host and target debugging
+* fixed Treble App options info
+* added more optimizations
+
 **CAOS R 2021.04.24**
 * phh treble patches v306
 * **reworked dynamic root, now it fully compatible with Termux**
