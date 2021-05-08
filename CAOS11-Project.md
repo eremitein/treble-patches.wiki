@@ -14,6 +14,7 @@ I began it because original project have not only pros (stability, speed, suppor
 * SPL 5 May 2021
 * phh treble patches v307
 * fixed (_my fault_) WiFi hotspot for some devices, like EMUI8
+* fixed Dialer crashing, which was wrong prop "ro.kernel.android.checkjni=1" in v306
 * added zero sensitivity for back swipe gesture
 * fixed clock ":" colon on the lockscreen
 * updated PixelProps to May SPL
