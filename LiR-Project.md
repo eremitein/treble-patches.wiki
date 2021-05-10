@@ -5,6 +5,19 @@
 **LiR** is a project which based on [LineageOS 18.1](https://github.com/LineageOS) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with all Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches. Has dynamic root which can be activated/deactivated without reboot - 'su' binary and SuperUser app (can works on all devices even with system read-only). Also has dynamic SafetyNet helper (but it compatible with not all devices), users have four ways to pass SafetyNet: **a**. just enable SafetyNet option (recommended) **b**. disable SafetyNet and enable "Spoof Pixel 5" then reboot **c**. enable both options and reboot **d**. mount system as RW and create empty file /system/phh/secure (legacy method)
 
 ## Changes
+**LiR 2021.05.09**
+* SPL 5 May 2021
+* phh treble patches v307
+* fixed Dialer crashing, which was wrong prop "ro.kernel.android.checkjni=1" in v306
+* reworked in-built screen recorder low video quality option (_need test!_)
+* added zero sensitivity for back swipe gesture
+* fixed clock ":" colon on the lockscreen
+* updated PixelProps to May SPL
+* removed patch for user build
+* disabled host and target debugging
+* fixed Treble App options info
+* added more optimizations
+
 **LiR 2021.04.23**
 * phh treble patches v306
 * April Security patch level
