@@ -10,6 +10,14 @@ I began it because original project have not only pros (stability, speed, suppor
 **d.** mount system as RW and create empty file /system/phh/secure (legacy method), and in the Recovery do Wipe or Format Data
 
 ## Changes
+**CAOS R 2021.05.27**
+* phh v308 treble patches
+* reworked Pixel 5 spoofing patch
+* added debug.sf.latch_unsignaled=1 (_experimental_)
+* set LTE by default for 'lavender'
+* fixed DT2W for Lenovo Z6
+* more optimizations
+
 **CAOS R 2021.05.07**
 * SPL 5 May 2021
 * phh treble patches v307
