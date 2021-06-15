@@ -11,6 +11,8 @@
 
 [**BLESS**](https://github.com/eremitein/treble-patches/wiki/BLESS-Project) is a project based on BlissROMs Q
 
+[**BLESS11**](https://github.com/eremitein/treble-patches/wiki/BLESS11-Project) is a project based on BlissROMs R
+
 [**crDRom**](https://github.com/eremitein/treble-patches/wiki/crDRom-Project) is a project based on crDroid Q
 
 [**crDRom11**](https://github.com/eremitein/treble-patches/wiki/crDRom11-Project) is a project based on crDroid R
