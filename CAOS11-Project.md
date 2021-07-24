@@ -10,6 +10,11 @@ I began it because original project have not only pros (stability, speed, suppor
 **d.** mount system as RW and create empty file /system/phh/secure (legacy method), and in the Recovery do Wipe or Format Data
 
 ## Changes
+**CAOS R 2021.07.21**
+* phh v310 treble patches
+* in Display settings added UI rounded corners options (similar to G-Visual Mod)
+* debug.sf.latch_unsignaled disabled for mt6785 and sd450
+
 **CAOS R 2021.05.27**
 * phh v308 treble patches
 * reworked Pixel 5 spoofing patch
