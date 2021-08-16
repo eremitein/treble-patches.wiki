@@ -10,6 +10,20 @@ I began it because original project have not only pros (stability, speed, suppor
 **d.** mount system as RW and create empty file /system/phh/secure (legacy method), and in the Recovery do Wipe or Format Data
 
 ## Changes
+**CAOS R 2021.08.15**
+* August SPL
+* phh v312 treble patches
+* imported much patches from [@sooti](https://github.com/sooti/) treble project: overlays and tweaks for Xiaomi Note 9 S/Pro/Max, overlays for Doogee Y8 and Umidigi A7 Pro, fix for IR blaster
+* included improvements for Xiaomi Note 9 S/Pro/Max overlays from [@Aarqw12](https://github.com/Aarqw12/vendor_hardware_overlay)
+* fixed random SystemUI force-close with some of the icons styles (not default/circular/filled/rounded)
+* reworked statusbar UI tuner and added switches for privacy icons: VPN, location, camera and microphone
+* option to switch back to pre-P mobile type icon style
+* added Bluetooth battery statusbar indicator
+* set device DHCP client hostname like the device name
+* fixed location icon margins for statusbar
+* disabled WPA2 to WPA3 auto-upgrade
+* added more Clang optimizations
+
 **CAOS R 2021.07.21**
 * phh v310 treble patches
 * in Display settings added UI rounded corners options (similar to G-Visual Mod)
