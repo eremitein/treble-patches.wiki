@@ -10,6 +10,24 @@ I began it because original project have not only pros (stability, speed, suppor
 **d.** mount system as RW and create empty file /system/phh/secure (legacy method), and in the Recovery do Wipe or Format Data
 
 ## Changes
+**CAOS R 2021.09.11**
+* September 2021 SPL
+* latest available phh patches
+* added VoLTE and VoWiFi statusbar icon support (_VoLTE confirmed_)
+* added VoLTE and VoWiFi icon switches in UI tuner (_works not as expected_)
+* reverted native AOSP Miracast screen sharing feature (_confirmed it works_)
+* fixup "show bluetooth battery level when available" (_confirmed it works_)
+* added open source replacement for Qualcomm aptX libraries (_need test_)
+* fixed a crash in settings in tts engine selection screen
+* moar UI rounded corners target
+* disabled vendor mismatch warning
+* possibility tap outside to dismiss power menu
+* fixed UI corner overlays for default icon shape
+* fixed SafetyNet CTS for Pixel5 Spoofing option
+* new updates for Redmi Note 9S/Pro/ProMax overlays
+* added wifi 5GHz hotspot support for "daisy"
+* plus other small improvements
+
 **CAOS R 2021.08.15**
 * August SPL
 * phh v312 treble patches
