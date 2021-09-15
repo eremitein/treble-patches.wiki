@@ -8,7 +8,7 @@
 **LiR R 21.09.15**
 * September 2021 SPL
 * latest available phh patches
-* added VoLTE and VoWiFi statusbar icon support (_VoLTE confirmed_)
+* added VoLTE and VoWiFi statusbar icon support
 * added VoLTE and VoWiFi icon switches in UI tuner (_need test_)
 * trying to fix wrong VoLTE and VoWiFi icons color with dark theme (_need test_)
 * reverted native AOSP Miracast screen sharing feature (_already in the LineageOS code_)
