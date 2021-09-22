@@ -5,6 +5,25 @@
 **crDRom11** is a project which based on [crDroid 7.x](https://github.com/crdroidandroid) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with some Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as original Phh AOSP GSI. Fully compatible with PHH-Treble patches. Has dynamic root which can be activated/deactivated without reboot - 'su' binary and SuperUser app (can works on all devices even with system read-only). Also has dynamic SafetyNet helper (but it compatible with not all devices), users have four ways to pass SafetyNet: **a**. just enable SafetyNet option (recommended) **b**. disable SafetyNet and enable "Spoof Pixel 5" then reboot **c**. enable both options and reboot **d**. mount system as RW and create empty file /system/phh/secure (legacy method)
 
 ## Changes
+**crDRom R 21.09.21**
+* crDroid 7.10 current code
+* latest available phh patches
+* replaced crDroidMusic with Eleven from LineageOS, removed Matlog
+* reverted native AOSP Miracast screen sharing feature (already in the LineageOS code)
+* imported much patches from [@sooti](https://github.com/sooti/) treble project: overlays and tweaks for Xiaomi Note 9 S/Pro/Max, overlays for Doogee Y8 and Umidigi A7 Pro, fix for IR blaster
+* included latest improvements for Xiaomi Note 9 S/Pro/Max overlays from [@Aarqw12](https://github.com/Aarqw12/vendor_hardware_overlay)
+* added open source replacement for Qualcomm aptX libraries
+* in Display settings added UI rounded corners options (similar to G-Visual Mod)
+* debug.sf.latch_unsignaled disabled for mt6785 and sd450 
+* fixed SafetyNet CTS for Pixel5 Spoofing option
+* added wifi 5GHz hotspot support for "daisy"
+* added UI tuner switch for VPN privacy icon
+* fixed location icon margins for statusbar
+* disabled WPA2 to WPA3 auto-upgrade
+* added more Clang optimizations
+* plus other small improvements
+* **known bugs**: softreboot loop on the lockscreen if enabled RobotoCondenced font in the Styles
+
 **crDRom R 21.05.21**
 * phh v308 treble patches
 * current crDroid 7.6 sources
