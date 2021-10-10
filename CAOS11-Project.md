@@ -16,6 +16,7 @@ I began it because original project have not only pros (stability, speed, suppor
 * trying to fix VoLTE and VoWiFi icon switches in UI tuner (_need test_)
 * trying to fix wrong VoLTE and VoWiFi icon color with dark theme (_need test_)
 * picked patches from Andy Yan: "always render windows into notch cutouts" and "enable multiple snap targets in landscape mode"
+* set system prop "ro.odm.camera=1" for all (_maybe can help with camera on some devices_)
 * added fix overlays resetting on every reboot
 * few Portuguese Brazilian translation
 * added network traffic monitor
