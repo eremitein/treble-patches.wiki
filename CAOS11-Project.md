@@ -10,6 +10,16 @@ I began it because original project have not only pros (stability, speed, suppor
 **d.** mount system as RW and create empty file /system/phh/secure (legacy method), and in the Recovery do Wipe or Format Data
 
 ## Changes
+**CAOS R 2021.10.10**
+* October 2021 SPL
+* latest available phh patches
+* trying to fix VoLTE and VoWiFi icon switches in UI tuner (_need test_)
+* trying to fix wrong VoLTE and VoWiFi icon color with dark theme (_need test_)
+* picked patches from Andy Yan: "always render windows into notch cutouts" and "enable multiple snap targets in landscape mode"
+* added fix overlays resetting on every reboot
+* few Portuguese Brazilian translation
+* added network traffic monitor
+
 **CAOS R 2021.09.11**
 * September 2021 SPL
 * latest available phh patches
