@@ -5,6 +5,16 @@
 **LiR** is a project which based on [LineageOS 18.1](https://github.com/LineageOS) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with all Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches. Has dynamic root which can be activated/deactivated without reboot - 'su' binary and SuperUser app (can works on all devices even with system read-only). Also has dynamic SafetyNet helper (but it compatible with not all devices), users have four ways to pass SafetyNet: **a**. just enable SafetyNet option (recommended) **b**. disable SafetyNet and enable "Spoof Pixel 5" then reboot **c**. enable both options and reboot **d**. mount system as RW and create empty file /system/phh/secure (legacy method)
 
 ## Changes
+**LiR R 21.10.12**
+* October 2021 SPL
+* latest available phh patches
+* trying to fix VoLTE and VoWiFi icon switches in UI tuner (_need test_)
+* trying to fix wrong VoLTE and VoWiFi icon color with dark theme (_need test_)
+* picked patches from Andy Yan: "always render windows into notch cutouts" and "enable multiple snap targets in landscape mode"
+* set system prop "ro.odm.camera=1" for all (_maybe can help with camera on some devices_)
+* added fix overlays resetting on every reboot
+* few Portuguese Brazilian translation
+
 **LiR R 21.09.15**
 * September 2021 SPL
 * latest available phh patches
