@@ -5,6 +5,15 @@
 **crDRom11** is a project which based on [crDroid 7.x](https://github.com/crdroidandroid) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with some Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as original Phh AOSP GSI. Fully compatible with PHH-Treble patches. Has dynamic root which can be activated/deactivated without reboot - 'su' binary and SuperUser app (can works on all devices even with system read-only). Also has dynamic SafetyNet helper (but it compatible with not all devices), users have four ways to pass SafetyNet: **a**. just enable SafetyNet option (recommended) **b**. disable SafetyNet and enable "Spoof Pixel 5" then reboot **c**. enable both options and reboot **d**. mount system as RW and create empty file /system/phh/secure (legacy method)
 
 ## Changes
+**crDRom R 21.10.13**
+* October 2021 SPL
+* crDroid 7.11 base
+* latest available phh patches
+* removed commit for A12 style QS media plugin, on the tablet devices it looks very bad
+* picked patches from Andy Yan: "always render windows into notch cutouts" and "enable multiple snap targets in landscape mode"
+* set system prop "ro.odm.camera=1" for all (_maybe can help with camera on some devices_)
+* added fix overlays resetting on every reboot
+
 **crDRom R 21.09.21**
 * crDroid 7.10 current code
 * latest available phh patches
