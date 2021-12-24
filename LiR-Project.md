@@ -5,6 +5,16 @@
 **LiR** is a project which based on [LineageOS 18.1](https://github.com/LineageOS) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with all Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches. Has dynamic root which can be activated/deactivated without reboot - 'su' binary and SuperUser app (can works on all devices even with system read-only). Also has dynamic SafetyNet helper (but it compatible with not all devices), users have four ways to pass SafetyNet: **a**. just enable SafetyNet option (recommended) **b**. disable SafetyNet and enable "Spoof Pixel 5" then reboot **c**. enable both options and reboot **d**. mount system as RW and create empty file /system/phh/secure (legacy method)
 
 ## Changes
+**LiR R 21.12.23**
+* December 2021 SPL
+* phh patches v313 + some stuff backported from v400 device_phh_treble: fixes for Xiaomi Mi 11 Lite 5G, Motorola One Fusion Plus, Huawei P10, Realme GT ME, Blackview BV9500Plus etc
+* trying to fix screen recorder bug on some devices (onemoretime..), thanks [Iceows](https://github.com/Iceows) for the points
+* added Phh option for enabling old cutout covering behavior in fullscreen mode
+* Umidigi A7 Pro: put notch value from stock framework-res
+* added patch for Huawei RIL signal indicator (by [Iceows](https://github.com/phhusson/platform_frameworks_opt_telephony/commit/64fa7c61a0a4b41b9e40a37b673699a45eb88b8c))
+* patch for vold timeout (by [Iceows](https://github.com/Iceows/platform_system_vold/commit/d3a5ff46fdff9f0fe115600168e4fd1e9a6df940))
+* override system fonts with user-selected overlays (_partially_)
+
 **LiR R 21.10.12**
 * October 2021 SPL
 * latest available phh patches
