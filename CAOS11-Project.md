@@ -10,6 +10,17 @@ I began it because original project have not only pros (stability, speed, suppor
 **d.** mount system as RW and create empty file /system/phh/secure (legacy method), and in the Recovery do Wipe or Format Data
 
 ## Changes
+**CAOS R 2021.12.27**
+* December 2021 SPL
+* phh patches v313 + some stuff backported from v400 device_phh_treble: fixes for Xiaomi Mi 11 Lite 5G, Motorola One Fusion Plus, Huawei P10, Realme GT ME, Blackview BV9500Plus etc
+* trying to fix screen recorder bug on some devices (onemoretime..), thanks [Iceows](https://github.com/Iceows) for the points
+* added Phh option for enabling old cutout covering behavior in fullscreen mode
+* Umidigi A7 Pro: put notch value from stock framework-res
+* added patch for Huawei RIL signal indicator (by [Iceows](https://github.com/phhusson/platform_frameworks_opt_telephony/commit/64fa7c61a0a4b41b9e40a37b673699a45eb88b8c))
+* patch for vold timeout (by [Iceows](https://github.com/Iceows/platform_system_vold/commit/d3a5ff46fdff9f0fe115600168e4fd1e9a6df940))
+* override system fonts with user-selected overlays (_partially_)
+* picked some commits from ProtonAOSP
+
 **CAOS R 2021.10.10**
 * October 2021 SPL
 * latest available phh patches
