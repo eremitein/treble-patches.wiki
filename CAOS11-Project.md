@@ -10,6 +10,20 @@ I began it because original project have not only pros (stability, speed, suppor
 **d.** mount system as RW and create empty file /system/phh/secure (legacy method), and in the Recovery do Wipe or Format Data
 
 ## Changes
+**CAOS R 2022.01.21**
+* January 2022 SPL
+* implemented Huawei IMS patches from [Iceows](https://github.com/Iceows)
+* added Seedvault app and option in Treble app for activating it
+* fixes for for some devices (mainly with Oreo vendor, A-only) access for media files from some apps like WhatsApp or Telegram (based on [Iceows's](https://github.com/Iceows) patch)
+* backported changes from v400h device_phh_treble: All devices support unprocessed audio source, Fix audio for Umidigi X and Gome U9, Add Netflix ID for Mi 11 lite 5G 
+* patch for gsicharger removed, should fix offline charger animation for some devices (_need test_)
+* added fix for Samsung J4 j4lteub with telegram and whatsapp camera (thanks •Johann• from tg)
+* trying to add support RMX2195: brightness, jackinput, fp (_need test_)
+* fix touch issue for Realme 6 Pro RMX2061/2063 devices, based on this [report](https://github.com/phhusson/treble_experimentations/issues/1971)
+* volume dialog UI now follows rounded corners
+* imported Realme 6 Pro RMX2061 overlay
+* added CAOS logo image
+
 **CAOS R 2021.12.27**
 * December 2021 SPL
 * phh patches v313 + some stuff backported from v400 device_phh_treble: fixes for Xiaomi Mi 11 Lite 5G, Motorola One Fusion Plus, Huawei P10, Realme GT ME, Blackview BV9500Plus etc
