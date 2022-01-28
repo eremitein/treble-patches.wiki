@@ -5,7 +5,22 @@
 **LiR** is a project which based on [LineageOS 18.1](https://github.com/LineageOS) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with all Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches. Has dynamic root which can be activated/deactivated without reboot - 'su' binary and SuperUser app (can works on all devices even with system read-only). Also has dynamic SafetyNet helper (but it compatible with not all devices), users have four ways to pass SafetyNet: **a**. just enable SafetyNet option (recommended) **b**. disable SafetyNet and enable "Spoof Pixel 5" then reboot **c**. enable both options and reboot **d**. mount system as RW and create empty file /system/phh/secure (legacy method)
 
 ## Changes
-**LiR R 21.12.23**
+**LiR 22.01.28**
+* January 2022 SPL
+* implemented Huawei IMS patches from [Iceows](https://github.com/Iceows)
+* fixes for for some devices (mainly with Oreo vendor, A-only) access for media files from some apps like WhatsApp or Telegram (based on [Iceows's](https://github.com/Iceows) patch)
+* backported changes from v400h device_phh_treble: All devices support unprocessed audio source, Fix audio for Umidigi X and Gome U9, Add Netflix ID for Mi 11 lite 5G 
+* patch for gsicharger removed, should fix offline charger animation for some devices (_need test_)
+* added fix for Samsung J4 j4lteub with telegram and whatsapp camera (thanks •Johann• from tg)
+* added support RMX2195: brightness, jackinput, fp
+* fix touch issue for Realme 6 Pro RMX2061/2063 devices, based on this [report](https://github.com/phhusson/treble_experimentations/issues/1971)
+* volume dialog UI now follows rounded corners
+* imported Realme 6 Pro RMX2061 overlay
+* opt-out cringe TCP info parsing error (AAAAA....) on legacy kernels ([commit](https://github.com/DerpFest-11/packages_modules_NetworkStack/commit/22fd53a977eeaf4e36be7bf6358ecf2c2737fa5e))
+* libprocessgroup: Do not remove uid cgroups directory ([commit](https://github.com/AospExtended/platform_system_core/commit/8d88f047d284fb0dad215542b83ac3f21369a1ee))
+* GarbageMonitor tile removed
+
+**LiR 21.12.23**
 * December 2021 SPL
 * phh patches v313 + some stuff backported from v400 device_phh_treble: fixes for Xiaomi Mi 11 Lite 5G, Motorola One Fusion Plus, Huawei P10, Realme GT ME, Blackview BV9500Plus etc
 * trying to fix screen recorder bug on some devices (onemoretime..), thanks [Iceows](https://github.com/Iceows) for the points
@@ -15,7 +30,7 @@
 * patch for vold timeout (by [Iceows](https://github.com/Iceows/platform_system_vold/commit/d3a5ff46fdff9f0fe115600168e4fd1e9a6df940))
 * override system fonts with user-selected overlays (_partially_)
 
-**LiR R 21.10.12**
+**LiR 21.10.12**
 * October 2021 SPL
 * latest available phh patches
 * trying to fix VoLTE and VoWiFi icon switches in UI tuner (_need test_)
@@ -25,7 +40,7 @@
 * added fix overlays resetting on every reboot
 * few Portuguese Brazilian translation
 
-**LiR R 21.09.15**
+**LiR 21.09.15**
 * September 2021 SPL
 * latest available phh patches
 * added VoLTE and VoWiFi statusbar icon support
@@ -46,20 +61,20 @@
 * disabled WPA2 to WPA3 auto-upgrade
 * plus other small improvements
 
-**LiR R 21.08.13**
+**LiR 21.08.13**
 * phh v312 treble patches
 * August SPL by LineageOS team
 * imported much patches from [@sooti](https://github.com/sooti/) treble project: overlays and tweaks for Xiaomi Note 9 S/Pro/Max, overlays for Doogee Y8 and Umidigi A7 Pro, fix for IR blaster
 * included improvements for Xiaomi Note 9 S/Pro/Max overlays from [@Aarqw12](https://github.com/Aarqw12/vendor_hardware_overlay)
 * added more Clang optimizations
 
-**LiR R 21.07.27**
+**LiR 21.07.27**
 * phh v310 treble patches
 * fixed random SystemUI force-close with some of the icons styles (not default/circular/filled/rounded)
 * in Display settings added UI rounded corners options (similar to G-Visual Mod)
 * debug.sf.latch_unsignaled disabled for mt6785 and sd450 
 
-**LiR R 21.05.25**
+**LiR 21.05.25**
 * phh v308 treble patches
 * reworked Pixel 5 spoofing patch
 * fixed in-built screen recorder "low video quality" option
