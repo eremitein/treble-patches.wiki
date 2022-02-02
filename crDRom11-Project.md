@@ -5,6 +5,23 @@
 **crDRom11** is a project which based on [crDroid 7.x](https://github.com/crdroidandroid) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with some Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as original Phh AOSP GSI. Fully compatible with PHH-Treble patches. Has dynamic root which can be activated/deactivated without reboot - 'su' binary and SuperUser app (can works on all devices even with system read-only). Also has dynamic SafetyNet helper (but it compatible with not all devices), users have four ways to pass SafetyNet: **a**. just enable SafetyNet option (recommended) **b**. disable SafetyNet and enable "Spoof Pixel 5" then reboot **c**. enable both options and reboot **d**. mount system as RW and create empty file /system/phh/secure (legacy method)
 
 ## Changes
+**crDRom R 22.02.01**
+* January 2022 SPL
+* crDroid 7.14 base
+* implemented Huawei IMS patches from [Iceows](https://github.com/Iceows)
+* fixes for for some devices (mainly with Oreo vendor, A-only) access for media files from some apps like WhatsApp or Telegram (based on [Iceows's](https://github.com/Iceows) patch)
+* backported changes from v400h device_phh_treble: All devices support unprocessed audio source, Fix audio for Umidigi X and Gome U9, Add Netflix ID for Mi 11 lite 5G
+* patch for gsicharger removed, should fix offline charger animation for some devices (_need test_)
+* added fix for Samsung J4 j4lteub with telegram and whatsapp camera (thanks •Johann• from tg)
+* added support RMX2195: brightness, jackinput, fp
+* fix touch issue for Realme 6 Pro RMX2061/2063 devices, based on this [report](https://github.com/phhusson/treble_experimentations/issues/1971)
+* imported Realme 6 Pro RMX2061 overlay
+* patch for vold timeout (by [Iceows](https://github.com/Iceows/platform_system_vold/commit/d3a5ff46fdff9f0fe115600168e4fd1e9a6df940))
+* opt-out cringe TCP info parsing error (AAAAA....) on legacy kernels ([commit](https://github.com/DerpFest-11/packages_modules_NetworkStack/commit/22fd53a977eeaf4e36be7bf6358ecf2c2737fa5e))
+* libprocessgroup: Do not remove uid cgroups directory ([commit](https://github.com/AospExtended/platform_system_core/commit/8d88f047d284fb0dad215542b83ac3f21369a1ee))
+* added patch for Huawei RIL signal indicator (by [Iceows](https://github.com/phhusson/platform_frameworks_opt_telephony/commit/64fa7c61a0a4b41b9e40a37b673699a45eb88b8c))
+* launcher replaced with Trebuchet from LineageOS 18.1
+
 **crDRom R 21.12.19**
 * crDroid 7.13 base
 * December 2021 SPL
