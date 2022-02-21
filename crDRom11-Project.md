@@ -5,6 +5,14 @@
 **crDRom11** is a project which based on [crDroid 7.x](https://github.com/crdroidandroid) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with some Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. And system can run with SELinux enforced state, as original Phh AOSP GSI. Fully compatible with PHH-Treble patches. Has dynamic root which can be activated/deactivated without reboot - 'su' binary and SuperUser app (can works on all devices even with system read-only). Also has dynamic SafetyNet helper (but it compatible with not all devices), users have four ways to pass SafetyNet: **a**. just enable SafetyNet option (recommended) **b**. disable SafetyNet and enable "Spoof Pixel 5" then reboot **c**. enable both options and reboot **d**. mount system as RW and create empty file /system/phh/secure (legacy method)
 
 ## Changes
+**crDRom R 22.02.20**
+* crDroid 7.15 base
+* February 2022 SPL
+* to the Phh settings > Misc added new options: Restart systemUI and Dump system logs
+* backported changes from v402 device_phh_treble: Fix DT2W on Xiaomi Mi 11 Lite 5G, Rename our brand from "Phh" to "google", [Moto One vision] Set eSCO size, Disable ODM display overlay for OnePlus 10 Pro, Remove Mi 11 Lite 5G (renoir) from the audio effects fix
+* SuperUser app replaced by updated new one (special thanks for contributors [ponces](https://github.com/ponces) and Amy). if you have problems after dirty update you should first remove app from Apps settings then disable/enable Superuser in Phh settings
+* patch for vold timeout applied for real now
+
 **crDRom R 22.02.01**
 * January 2022 SPL
 * crDroid 7.14 base
