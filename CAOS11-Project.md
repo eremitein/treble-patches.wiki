@@ -10,6 +10,13 @@ I began it because original project have not only pros (stability, speed, suppor
 **d.** mount system as RW and create empty file /system/phh/secure (legacy method), and in the Recovery do Wipe or Format Data
 
 ## Changes
+**CAOS R 2022.02.28**
+* February 2022 SPL (only date bumped)
+* to the Phh settings > Misc added new options: Restart systemUI and Dump system logs
+* backported changes from available device_phh_treble: Give Sony shutter/focus on all Sony devices, Overwrite media volume vendor values on Xiaomi Mi 11 Lite 5G, Disable fingerprint sensor input from Doogee S88 Pro, Add MiPad5's Netflix L1 prop, Fix DT2W on Xiaomi Mi 11 Lite 5G, Rename our brand from "Phh" to "google", [Moto One vision] Set eSCO size, Disable ODM display overlay for OnePlus 10 Pro, Remove Mi 11 Lite 5G (renoir) from the audio effects fix
+* to the Settings > Backup added options to select SeedVault provider; also now worked `*#*#restore#*#*` from dialer
+* for "daisy" enabled navbar by default to prevent conflicts with SystemUI + Gapps
+
 **CAOS R 2022.01.21**
 * January 2022 SPL
 * implemented Huawei IMS patches from [Iceows](https://github.com/Iceows)
