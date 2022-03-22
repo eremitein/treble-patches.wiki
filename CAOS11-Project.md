@@ -10,6 +10,17 @@ I began it because original project have not only pros (stability, speed, suppor
 **d.** mount system as RW and create empty file /system/phh/secure (legacy method), and in the Recovery do Wipe or Format Data
 
 ## Changes
+**CAOS R 2022.03.21**
+* March 2022 SPL (only date bumped)
+* restored Wi-Fi 'Do not validate' option in CA certificate spinner
+* added blockdev calls for RW system, this can be fix read-write mounting for some devices and otherwise can broke boot on some ones (_need test_)
+* backported changes from device_phh_treble: Fix Play Services crashing on Galaxy S21 Ultra, Fix bluetooth audio Motorola 'liber', Disable fingerprint gestures for Stylo 7 4G variant
+* backported from frameworks_av: fixup! Not all sources in a route are valid
+* backported from system_core: Let system override ro.apex.updatable
+* opt-out cringe TCP info parsing error (AAAAA....) on legacy kernels ([commit](https://github.com/DerpFest-11/packages_modules_NetworkStack/commit/22fd53a977eeaf4e36be7bf6358ecf2c2737fa5e))
+* libprocessgroup: Do not remove uid cgroups directory ([commit](https://github.com/AospExtended/platform_system_core/commit/8d88f047d284fb0dad215542b83ac3f21369a1ee))
+* reworked 'daisy' overlay
+
 **CAOS R 2022.02.28**
 * February 2022 SPL (only date bumped)
 * to the Phh settings > Misc added new options: Restart systemUI and Dump system logs
