@@ -5,6 +5,15 @@
 **LiR** is a project which based on [LineageOS 18.1](https://github.com/LineageOS) with [Andy Yan](https://github.com/AndyCGYan)'s and [phhusson](https://github.com/phhusson)'s Treble GSI patches. Built with all Andy's patches & recommendations, also even without "ALLOW_MISSING_DEPENDENCIES=true" flag. System can run with SELinux enforced state, as an original Phh AOSP GSI. Fully compatible with PHH-Treble patches. Has dynamic root which can be activated/deactivated without reboot - 'su' binary and SuperUser app (can works on all devices even with system read-only). Also has dynamic SafetyNet helper (but it compatible with not all devices), users have four ways to pass SafetyNet: **a**. just enable SafetyNet option (recommended) **b**. disable SafetyNet and enable "Spoof Pixel 5" then reboot **c**. enable both options and reboot **d**. mount system as RW and create empty file /system/phh/secure (legacy method)
 
 ## Changes
+**LiR 22.03.25**
+* March 2022 SPL
+* added blockdev calls for RW system, this can be fix read-write mounting for some devices and otherwise can broke boot on some ones (_need test_)
+* backported changes from device_phh_treble: Add Samsung way to grab ro.telephony.default_network, Change fingerprint manifest grep, Samsung: keep user's recovery, Fix Play Services crashing on Galaxy S21 Ultra, Fix bluetooth audio Motorola 'liber', Disable fingerprint gestures for Stylo 7 4G variant
+* backported from frameworks_av: fixup! Not all sources in route are valid
+* backported from system_core: Let system override ro.apex.updatable
+* restored SuperUser legacy app
+* reworked 'daisy' overlay
+
 **LiR 22.02.23**
 * February 2022 SPL
 * to the Phh settings > Misc added new options: Restart systemUI and Dump system logs
